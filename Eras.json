@@ -1,0 +1,221 @@
+[
+  {
+    "name": "Early Middle Ages",
+    "eraNumber": 0,
+    "researchAgreementCost": 150,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Levy Spearmen",
+    "startingGold": 50,
+    "startingCulture": 0,
+    "settlerPopulation": 1,
+    "settlerBuildings": [],
+    "startingObsoleteWonders": [],
+    "baseUnitBuyCost": 160,
+    "embarkDefense": 3,
+    "startPercent": 0,
+    "citySound": "ancient",
+    "iconRGB": [
+      120,
+      90,
+      60
+    ]
+  },
+  {
+    "name": "High Middle Ages",
+    "eraNumber": 1,
+    "researchAgreementCost": 200,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Man-at-Arms",
+    "startingGold": 100,
+    "startingCulture": 25,
+    "settlerPopulation": 1,
+    "settlerBuildings": [
+      "Granary"
+    ],
+    "startingObsoleteWonders": [],
+    "baseUnitBuyCost": 220,
+    "embarkDefense": 5,
+    "startPercent": 15,
+    "citySound": "classical",
+    "iconRGB": [
+      160,
+      110,
+      50
+    ]
+  },
+  {
+    "name": "Late Middle Ages and Renaissance",
+    "eraNumber": 2,
+    "researchAgreementCost": 250,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 1,
+    "startingMilitaryUnit": "Landsknecht Pikemen",
+    "startingGold": 150,
+    "startingCulture": 60,
+    "settlerPopulation": 2,
+    "settlerBuildings": [
+      "Granary",
+      "Workshop"
+    ],
+    "startingObsoleteWonders": [],
+    "baseUnitBuyCost": 300,
+    "embarkDefense": 8,
+    "startPercent": 30,
+    "citySound": "medieval",
+    "iconRGB": [
+      180,
+      60,
+      60
+    ]
+  },
+  {
+    "name": "Early Modern Era",
+    "eraNumber": 3,
+    "researchAgreementCost": 300,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 1,
+    "startingMilitaryUnitCount": 2,
+    "startingMilitaryUnit": "Musketeer",
+    "startingGold": 220,
+    "startingCulture": 120,
+    "settlerPopulation": 2,
+    "settlerBuildings": [
+      "Granary",
+      "Workshop",
+      "Market"
+    ],
+    "startingObsoleteWonders": [],
+    "baseUnitBuyCost": 380,
+    "embarkDefense": 12,
+    "startPercent": 45,
+    "citySound": "renaissance",
+    "iconRGB": [
+      60,
+      100,
+      170
+    ]
+  },
+  {
+    "name": "Age of Enlightenment",
+    "eraNumber": 4,
+    "researchAgreementCost": 350,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 2,
+    "startingMilitaryUnit": "Line Infantry",
+    "startingGold": 300,
+    "startingCulture": 200,
+    "settlerPopulation": 3,
+    "settlerBuildings": [
+      "Granary",
+      "Workshop",
+      "Market",
+      "University"
+    ],
+    "startingObsoleteWonders": [],
+    "baseUnitBuyCost": 460,
+    "embarkDefense": 16,
+    "startPercent": 60,
+    "citySound": "renaissance",
+    "iconRGB": [
+      200,
+      170,
+      50
+    ]
+  },
+  {
+    "name": "Industrial Era",
+    "eraNumber": 5,
+    "researchAgreementCost": 400,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 2,
+    "startingMilitaryUnit": "Riflemen",
+    "startingGold": 400,
+    "startingCulture": 300,
+    "settlerPopulation": 3,
+    "settlerBuildings": [
+      "Granary",
+      "Workshop",
+      "Market",
+      "University",
+      "Factory"
+    ],
+    "startingObsoleteWonders": [],
+    "baseUnitBuyCost": 560,
+    "embarkDefense": 22,
+    "startPercent": 72,
+    "citySound": "industrial",
+    "iconRGB": [
+      90,
+      90,
+      100
+    ]
+  },
+  {
+    "name": "Age of World Wars",
+    "eraNumber": 6,
+    "researchAgreementCost": 450,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 3,
+    "startingMilitaryUnit": "Great War Infantry",
+    "startingGold": 550,
+    "startingCulture": 450,
+    "settlerPopulation": 4,
+    "settlerBuildings": [
+      "Granary",
+      "Workshop",
+      "Market",
+      "University",
+      "Factory",
+      "Hospital"
+    ],
+    "startingObsoleteWonders": [],
+    "baseUnitBuyCost": 680,
+    "embarkDefense": 30,
+    "startPercent": 85,
+    "citySound": "modern",
+    "iconRGB": [
+      70,
+      110,
+      70
+    ]
+  },
+  {
+    "name": "Cold War and Contemporary Era",
+    "eraNumber": 7,
+    "researchAgreementCost": 500,
+    "startingSettlerCount": 1,
+    "startingWorkerCount": 2,
+    "startingMilitaryUnitCount": 3,
+    "startingMilitaryUnit": "Modern Infantry",
+    "startingGold": 750,
+    "startingCulture": 650,
+    "settlerPopulation": 5,
+    "settlerBuildings": [
+      "Granary",
+      "Workshop",
+      "Market",
+      "University",
+      "Factory",
+      "Hospital",
+      "Research Lab"
+    ],
+    "startingObsoleteWonders": [],
+    "baseUnitBuyCost": 820,
+    "embarkDefense": 40,
+    "startPercent": 93,
+    "citySound": "atomic",
+    "iconRGB": [
+      40,
+      150,
+      200
+    ]
+  }
+]

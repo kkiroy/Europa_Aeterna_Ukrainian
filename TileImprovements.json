@@ -1,0 +1,221 @@
+[
+  {
+    "name": "Farm",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "food": 1,
+    "turnsToBuild": 5,
+    "techRequired": "Three-Field Rotation",
+    "uniques": [
+      "[+1 Food] from [Fresh Water] tiles <after discovering [Feudalism]>",
+      "[+1 Food] <after discovering [Agricultural Improvement]>"
+    ],
+    "shortcutKey": "I"
+  },
+  {
+    "name": "Mine",
+    "terrainsCanBeBuiltOn": [
+      "Hill"
+    ],
+    "production": 1,
+    "turnsToBuild": 6,
+    "techRequired": "Ironworking and Smithing",
+    "uniques": [
+      "[+1 Production] <after discovering [Steam Engine]>",
+      "Can also be built on tiles adjacent to [Iron]",
+      "Can also be built on tiles adjacent to [Coal]"
+    ],
+    "shortcutKey": "M"
+  },
+  {
+    "name": "Lumber Camp",
+    "terrainsCanBeBuiltOn": [
+      "Forest"
+    ],
+    "production": 1,
+    "turnsToBuild": 5,
+    "techRequired": "Early Seafaring",
+    "uniques": [
+      "[+1 Production] <after discovering [Manufactories]>"
+    ],
+    "shortcutKey": "L"
+  },
+  {
+    "name": "Pasture",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains",
+      "Hill"
+    ],
+    "production": 1,
+    "turnsToBuild": 5,
+    "techRequired": "Three-Field Rotation",
+    "uniques": [
+      "[+1 Food] <after discovering [Agricultural Improvement]>"
+    ],
+    "shortcutKey": "P"
+  },
+  {
+    "name": "Plantation",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains",
+      "Forest",
+      "Hill"
+    ],
+    "gold": 1,
+    "turnsToBuild": 5,
+    "techRequired": "Craft Guilds",
+    "uniques": [
+      "[+1 Gold] <after discovering [Chartered Companies]>"
+    ],
+    "shortcutKey": "P"
+  },
+  {
+    "name": "Vineyard",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains",
+      "Hill"
+    ],
+    "gold": 1,
+    "culture": 1,
+    "turnsToBuild": 5,
+    "techRequired": "Monastic Scriptoria",
+    "shortcutKey": "V"
+  },
+  {
+    "name": "Hunting Lodge",
+    "terrainsCanBeBuiltOn": [
+      "Forest",
+      "Tundra"
+    ],
+    "gold": 1,
+    "turnsToBuild": 5,
+    "techRequired": "Early Seafaring",
+    "uniques": [
+      "[+1 Gold] <after discovering [Hanseatic Commerce]>"
+    ],
+    "shortcutKey": "H"
+  },
+  {
+    "name": "Quarry",
+    "terrainsCanBeBuiltOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "production": 1,
+    "turnsToBuild": 6,
+    "techRequired": "Stone Castles",
+    "shortcutKey": "Q"
+  },
+  {
+    "name": "Fishing Boats",
+    "terrainsCanBeBuiltOn": [
+      "Coast"
+    ],
+    "food": 1,
+    "turnsToBuild": 4,
+    "techRequired": "Early Seafaring",
+    "uniques": [
+      "[+1 Gold] <after discovering [Hanseatic Commerce]>"
+    ],
+    "shortcutKey": "F"
+  },
+  {
+    "name": "Oil Rig",
+    "terrainsCanBeBuiltOn": [
+      "Coast",
+      "Tundra",
+      "Marsh",
+      "Plains"
+    ],
+    "production": 2,
+    "gold": 1,
+    "turnsToBuild": 7,
+    "techRequired": "Industrial Chemistry",
+    "shortcutKey": "O"
+  },
+  {
+    "name": "Trading Fair",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains",
+      "Forest",
+      "Coast"
+    ],
+    "gold": 2,
+    "turnsToBuild": 6,
+    "techRequired": "Hanseatic Commerce",
+    "uniques": [
+      "[+1 Gold] <after discovering [Stock Exchanges]>",
+      "[+1 Culture] <after discovering [Renaissance Humanism]>"
+    ],
+    "shortcutKey": "T"
+  },
+  {
+    "name": "Feudal Manor",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "food": 1,
+    "production": 1,
+    "gold": 1,
+    "turnsToBuild": 7,
+    "techRequired": "Feudalism",
+    "uniques": [
+      "[+1 Culture] <after discovering [Chivalry and Crusades]>",
+      "Cannot be built next to another [Feudal Manor]"
+    ],
+    "shortcutKey": "E"
+  },
+  {
+    "name": "Bastion Fortress",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains",
+      "Hill",
+      "Tundra"
+    ],
+    "turnsToBuild": 8,
+    "techRequired": "Bastion Fortifications",
+    "uniques": [
+      "Gives a defensive bonus of [75]%",
+      "Cannot be built next to another [Bastion Fortress]"
+    ],
+    "shortcutKey": "B"
+  },
+  {
+    "name": "Road",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains",
+      "Hill",
+      "Tundra",
+      "Forest",
+      "Desert",
+      "Snow"
+    ],
+    "turnsToBuild": 3,
+    "techRequired": "Carolingian Administration",
+    "shortcutKey": "R"
+  },
+  {
+    "name": "Railroad",
+    "terrainsCanBeBuiltOn": [
+      "Grassland",
+      "Plains",
+      "Hill",
+      "Tundra",
+      "Forest",
+      "Desert",
+      "Snow"
+    ],
+    "turnsToBuild": 4,
+    "techRequired": "Railways",
+    "shortcutKey": "R"
+  }
+]

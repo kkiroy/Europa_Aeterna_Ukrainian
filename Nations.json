@@ -1,0 +1,904 @@
+[
+  {
+    "name": "Kingdom of France",
+    "leaderName": "Charlemagne and Napoleon",
+    "adjective": [
+      "French"
+    ],
+    "startBias": [
+      "Grassland"
+    ],
+    "preferredVictoryType": "Cultural",
+    "personality": "Aggressive",
+    "outerColor": [
+      24,
+      56,
+      130
+    ],
+    "innerColor": [
+      240,
+      210,
+      80
+    ],
+    "uniqueName": "L'Etat et la Gloire",
+    "uniques": [
+      "[+2 Culture] in all cities",
+      "[+15]% Production when constructing wonders"
+    ],
+    "cities": [
+      "Paris",
+      "Lyon",
+      "Marseille",
+      "Bordeaux",
+      "Toulouse",
+      "Nantes",
+      "Strasbourg",
+      "Rouen",
+      "Lille",
+      "Orleans",
+      "Reims",
+      "Dijon"
+    ],
+    "favoredReligion": "Catholicism"
+  },
+  {
+    "name": "Kingdom of England",
+    "leaderName": "Elizabeth I",
+    "adjective": [
+      "English"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Scientific",
+    "personality": "Diplomatic",
+    "outerColor": [
+      180,
+      25,
+      35
+    ],
+    "innerColor": [
+      245,
+      245,
+      245
+    ],
+    "uniqueName": "Rule Britannia",
+    "uniques": [
+      "[+2] Movement for all [Water] units",
+      "[+1 Gold] from [Coast] tiles"
+    ],
+    "cities": [
+      "London",
+      "York",
+      "Bristol",
+      "Oxford",
+      "Cambridge",
+      "Manchester",
+      "Liverpool",
+      "Plymouth",
+      "Norwich",
+      "Canterbury",
+      "Portsmouth",
+      "Newcastle"
+    ],
+    "favoredReligion": "Protestantism"
+  },
+  {
+    "name": "Kingdom of Spain",
+    "leaderName": "Charles V",
+    "adjective": [
+      "Spanish"
+    ],
+    "startBias": [
+      "Hill"
+    ],
+    "preferredVictoryType": "Domination",
+    "personality": "Aggressive",
+    "outerColor": [
+      210,
+      160,
+      20
+    ],
+    "innerColor": [
+      165,
+      25,
+      30
+    ],
+    "uniqueName": "Siglo de Oro",
+    "uniques": [
+      "[+2 Gold] from [Silver] tiles",
+      "[+15]% Strength when fighting in foreign territory"
+    ],
+    "cities": [
+      "Madrid",
+      "Toledo",
+      "Seville",
+      "Barcelona",
+      "Valencia",
+      "Granada",
+      "Zaragoza",
+      "Cordoba",
+      "Cadiz",
+      "Valladolid",
+      "Burgos",
+      "Bilbao"
+    ],
+    "favoredReligion": "Catholicism"
+  },
+  {
+    "name": "Kingdom of Portugal",
+    "leaderName": "Henry the Navigator",
+    "adjective": [
+      "Portuguese"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Diplomatic",
+    "personality": "Neutral",
+    "outerColor": [
+      20,
+      105,
+      55
+    ],
+    "innerColor": [
+      230,
+      230,
+      230
+    ],
+    "uniqueName": "Mare Clausum",
+    "uniques": [
+      "[+2 Gold] from [Harbor]",
+      "[+1] Sight for all [Water] units"
+    ],
+    "cities": [
+      "Lisbon",
+      "Porto",
+      "Coimbra",
+      "Braga",
+      "Evora",
+      "Faro",
+      "Setubal",
+      "Viseu",
+      "Aveiro",
+      "Guimaraes"
+    ],
+    "favoredReligion": "Catholicism"
+  },
+  {
+    "name": "Hanseatic League",
+    "leaderName": "Heinrich Vorrath",
+    "adjective": [
+      "Hanseatic"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Diplomatic",
+    "personality": "Diplomatic",
+    "outerColor": [
+      200,
+      35,
+      45
+    ],
+    "innerColor": [
+      245,
+      240,
+      220
+    ],
+    "uniqueName": "Queen of the Baltic",
+    "uniques": [
+      "[+25]% [Gold] in all cities",
+      "Resting point for Influence with City-States is increased by [15]"
+    ],
+    "cities": [
+      "Lubeck",
+      "Hamburg",
+      "Bremen",
+      "Rostock",
+      "Stralsund",
+      "Wismar",
+      "Kiel",
+      "Magdeburg",
+      "Brunswick",
+      "Luneburg"
+    ],
+    "favoredReligion": "Protestantism"
+  },
+  {
+    "name": "Kingdom of Prussia",
+    "leaderName": "Frederick the Great",
+    "adjective": [
+      "Prussian"
+    ],
+    "startBias": [
+      "Plains"
+    ],
+    "preferredVictoryType": "Domination",
+    "personality": "Aggressive",
+    "outerColor": [
+      35,
+      45,
+      65
+    ],
+    "innerColor": [
+      225,
+      225,
+      235
+    ],
+    "uniqueName": "Iron and Discipline",
+    "uniques": [
+      "Military units gain [+25]% XP from combat",
+      "[-15]% maintenance cost for units"
+    ],
+    "cities": [
+      "Berlin",
+      "Konigsberg",
+      "Potsdam",
+      "Breslau",
+      "Stettin",
+      "Magdeburg",
+      "Cologne",
+      "Essen",
+      "Dusseldorf",
+      "Frankfurt",
+      "Hanover",
+      "Dresden"
+    ],
+    "favoredReligion": "Protestantism"
+  },
+  {
+    "name": "Habsburg Empire",
+    "leaderName": "Maria Theresa",
+    "adjective": [
+      "Austrian"
+    ],
+    "startBias": [
+      "Hill"
+    ],
+    "preferredVictoryType": "Diplomatic",
+    "personality": "Diplomatic",
+    "outerColor": [
+      235,
+      195,
+      35
+    ],
+    "innerColor": [
+      30,
+      30,
+      30
+    ],
+    "uniqueName": "Bella Gerant Alii",
+    "uniques": [
+      "[+2 Happiness] in all cities",
+      "[+15]% [Culture] in all cities"
+    ],
+    "cities": [
+      "Vienna",
+      "Prague",
+      "Budapest",
+      "Graz",
+      "Innsbruck",
+      "Salzburg",
+      "Linz",
+      "Brno",
+      "Trieste",
+      "Pressburg",
+      "Zagreb",
+      "Klagenfurt"
+    ],
+    "favoredReligion": "Catholicism"
+  },
+  {
+    "name": "Italian States",
+    "leaderName": "Lorenzo de Medici",
+    "adjective": [
+      "Italian"
+    ],
+    "startBias": [
+      "Grassland"
+    ],
+    "preferredVictoryType": "Cultural",
+    "personality": "Neutral",
+    "outerColor": [
+      30,
+      130,
+      75
+    ],
+    "innerColor": [
+      245,
+      245,
+      245
+    ],
+    "uniqueName": "Cradle of the Renaissance",
+    "uniques": [
+      "[+25]% [Culture] in capital",
+      "[+2 Science] in all cities"
+    ],
+    "cities": [
+      "Florence",
+      "Rome",
+      "Venice",
+      "Milan",
+      "Naples",
+      "Genoa",
+      "Bologna",
+      "Turin",
+      "Palermo",
+      "Siena",
+      "Pisa",
+      "Verona"
+    ],
+    "favoredReligion": "Catholicism"
+  },
+  {
+    "name": "United Provinces",
+    "leaderName": "William of Orange",
+    "adjective": [
+      "Dutch"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Scientific",
+    "personality": "Diplomatic",
+    "outerColor": [
+      230,
+      110,
+      25
+    ],
+    "innerColor": [
+      240,
+      240,
+      250
+    ],
+    "uniqueName": "VOC Trade Monopoly",
+    "uniques": [
+      "[+1 Gold] from every luxury resource",
+      "[+1 Food] from [Marsh] tiles"
+    ],
+    "cities": [
+      "Amsterdam",
+      "Rotterdam",
+      "The Hague",
+      "Utrecht",
+      "Antwerp",
+      "Ghent",
+      "Bruges",
+      "Leiden",
+      "Groningen",
+      "Haarlem"
+    ],
+    "favoredReligion": "Protestantism"
+  },
+  {
+    "name": "Kingdom of Sweden",
+    "leaderName": "Gustavus Adolphus",
+    "adjective": [
+      "Swedish"
+    ],
+    "startBias": [
+      "Forest"
+    ],
+    "preferredVictoryType": "Domination",
+    "personality": "Aggressive",
+    "outerColor": [
+      30,
+      90,
+      175
+    ],
+    "innerColor": [
+      240,
+      200,
+      30
+    ],
+    "uniqueName": "Dominium Maris Baltici",
+    "uniques": [
+      "[+1 Production] from [Iron] tiles",
+      "[+15]% Strength for [Gunpowder] units"
+    ],
+    "cities": [
+      "Stockholm",
+      "Uppsala",
+      "Gothenburg",
+      "Malmo",
+      "Lund",
+      "Kalmar",
+      "Visby",
+      "Abo",
+      "Vasteras",
+      "Norrkoping"
+    ],
+    "favoredReligion": "Protestantism"
+  },
+  {
+    "name": "Polish-Lithuanian Commonwealth",
+    "leaderName": "John III Sobieski",
+    "adjective": [
+      "Polish"
+    ],
+    "startBias": [
+      "Plains"
+    ],
+    "preferredVictoryType": "Domination",
+    "personality": "Neutral",
+    "outerColor": [
+      200,
+      30,
+      45
+    ],
+    "innerColor": [
+      250,
+      250,
+      250
+    ],
+    "uniqueName": "Golden Liberty",
+    "uniques": [
+      "[+1 Food] from [Wheat] tiles",
+      "[+15]% Production when constructing [Mounted] units"
+    ],
+    "cities": [
+      "Warsaw",
+      "Krakow",
+      "Vilnius",
+      "Gdansk",
+      "Lviv",
+      "Poznan",
+      "Torun",
+      "Lublin",
+      "Kaunas",
+      "Brest",
+      "Grodno",
+      "Sandomierz"
+    ],
+    "favoredReligion": "Catholicism"
+  },
+  {
+    "name": "Kievan Rus",
+    "leaderName": "Yaroslav the Wise",
+    "adjective": [
+      "Ruthenian"
+    ],
+    "startBias": [
+      "Forest"
+    ],
+    "preferredVictoryType": "Cultural",
+    "personality": "Neutral",
+    "outerColor": [
+      35,
+      85,
+      165
+    ],
+    "innerColor": [
+      240,
+      205,
+      45
+    ],
+    "uniqueName": "Varangian Trade Route",
+    "uniques": [
+      "[+2 Gold] from [Furs] tiles",
+      "[+1 Culture] from [Monastery]"
+    ],
+    "cities": [
+      "Kyiv",
+      "Chernihiv",
+      "Pereyaslav",
+      "Novgorod",
+      "Smolensk",
+      "Polotsk",
+      "Halych",
+      "Volodymyr",
+      "Turov",
+      "Lutsk",
+      "Vyshhorod",
+      "Bilhorod"
+    ],
+    "favoredReligion": "Eastern Orthodoxy"
+  },
+  {
+    "name": "Cossack Hetmanate",
+    "leaderName": "Bohdan Khmelnytsky",
+    "adjective": [
+      "Cossack"
+    ],
+    "startBias": [
+      "Plains"
+    ],
+    "preferredVictoryType": "Domination",
+    "personality": "Aggressive",
+    "outerColor": [
+      140,
+      30,
+      45
+    ],
+    "innerColor": [
+      240,
+      200,
+      50
+    ],
+    "uniqueName": "Steppe Freedom",
+    "uniques": [
+      "[+1] Movement for all [Mounted] units",
+      "[+15]% Strength when fighting in friendly territory"
+    ],
+    "cities": [
+      "Chyhyryn",
+      "Baturyn",
+      "Hlukhiv",
+      "Poltava",
+      "Nizhyn",
+      "Pereiaslav",
+      "Korsun",
+      "Uman",
+      "Bratslav",
+      "Kaniv",
+      "Lubny",
+      "Myrhorod"
+    ],
+    "favoredReligion": "Eastern Orthodoxy"
+  },
+  {
+    "name": "Byzantine Empire",
+    "leaderName": "Basil II",
+    "adjective": [
+      "Byzantine"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Cultural",
+    "personality": "Diplomatic",
+    "outerColor": [
+      125,
+      35,
+      135
+    ],
+    "innerColor": [
+      235,
+      190,
+      45
+    ],
+    "uniqueName": "Imperium Romanum",
+    "uniques": [
+      "[+25]% City Strength in capital",
+      "[+2 Gold] in capital"
+    ],
+    "cities": [
+      "Constantinople",
+      "Thessaloniki",
+      "Nicaea",
+      "Trebizond",
+      "Adrianople",
+      "Smyrna",
+      "Athens",
+      "Corinth",
+      "Dyrrhachium",
+      "Mystras",
+      "Sinope",
+      "Cherson"
+    ],
+    "favoredReligion": "Eastern Orthodoxy"
+  },
+  {
+    "name": "Ottoman Empire",
+    "leaderName": "Suleiman the Magnificent",
+    "adjective": [
+      "Ottoman"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Domination",
+    "personality": "Aggressive",
+    "outerColor": [
+      25,
+      120,
+      75
+    ],
+    "innerColor": [
+      245,
+      245,
+      245
+    ],
+    "uniqueName": "Sublime Porte",
+    "uniques": [
+      "[+25]% Production when constructing [Siege] units",
+      "[-25]% Unhappiness from [Occupied] cities"
+    ],
+    "cities": [
+      "Istanbul",
+      "Edirne",
+      "Bursa",
+      "Ankara",
+      "Belgrade",
+      "Sofia",
+      "Sarajevo",
+      "Skopje",
+      "Salonica",
+      "Izmir",
+      "Konya",
+      "Gallipoli"
+    ],
+    "favoredReligion": "Islam"
+  },
+  {
+    "name": "Kingdom of Denmark-Norway",
+    "leaderName": "Christian IV",
+    "adjective": [
+      "Dano-Norwegian"
+    ],
+    "startBias": [
+      "Coast"
+    ],
+    "preferredVictoryType": "Time",
+    "personality": "Neutral",
+    "outerColor": [
+      195,
+      30,
+      40
+    ],
+    "innerColor": [
+      250,
+      250,
+      250
+    ],
+    "uniqueName": "Sound Dues",
+    "uniques": [
+      "[+2 Gold] from [Herring] tiles",
+      "Can embark and disembark without movement cost"
+    ],
+    "cities": [
+      "Copenhagen",
+      "Oslo",
+      "Bergen",
+      "Trondheim",
+      "Aarhus",
+      "Odense",
+      "Aalborg",
+      "Stavanger",
+      "Malmo",
+      "Elsinore"
+    ],
+    "favoredReligion": "Protestantism"
+  },
+  {
+    "name": "Geneva",
+    "cityStateType": "Mercantile",
+    "adjective": [
+      "Genevan"
+    ],
+    "outerColor": [
+      210,
+      40,
+      40
+    ],
+    "innerColor": [
+      240,
+      200,
+      40
+    ],
+    "cities": [
+      "Geneva"
+    ]
+  },
+  {
+    "name": "Zurich",
+    "cityStateType": "Mercantile",
+    "adjective": [
+      "Zurich"
+    ],
+    "outerColor": [
+      30,
+      100,
+      180
+    ],
+    "innerColor": [
+      250,
+      250,
+      250
+    ],
+    "cities": [
+      "Zurich"
+    ]
+  },
+  {
+    "name": "Vatican City",
+    "cityStateType": "Religious",
+    "adjective": [
+      "Papal"
+    ],
+    "outerColor": [
+      240,
+      205,
+      45
+    ],
+    "innerColor": [
+      250,
+      250,
+      250
+    ],
+    "cities": [
+      "Vatican City"
+    ]
+  },
+  {
+    "name": "Ragusa",
+    "cityStateType": "Maritime",
+    "adjective": [
+      "Ragusan"
+    ],
+    "outerColor": [
+      165,
+      30,
+      40
+    ],
+    "innerColor": [
+      245,
+      245,
+      245
+    ],
+    "cities": [
+      "Ragusa"
+    ]
+  },
+  {
+    "name": "Riga",
+    "cityStateType": "Maritime",
+    "adjective": [
+      "Rigan"
+    ],
+    "outerColor": [
+      140,
+      35,
+      50
+    ],
+    "innerColor": [
+      250,
+      250,
+      250
+    ],
+    "cities": [
+      "Riga"
+    ]
+  },
+  {
+    "name": "Dublin",
+    "cityStateType": "Cultured",
+    "adjective": [
+      "Irish"
+    ],
+    "outerColor": [
+      35,
+      145,
+      70
+    ],
+    "innerColor": [
+      245,
+      245,
+      245
+    ],
+    "cities": [
+      "Dublin"
+    ]
+  },
+  {
+    "name": "Edinburgh",
+    "cityStateType": "Cultured",
+    "adjective": [
+      "Scottish"
+    ],
+    "outerColor": [
+      30,
+      80,
+      165
+    ],
+    "innerColor": [
+      250,
+      250,
+      250
+    ],
+    "cities": [
+      "Edinburgh"
+    ]
+  },
+  {
+    "name": "Brussels",
+    "cityStateType": "Diplomatic",
+    "adjective": [
+      "Belgian"
+    ],
+    "outerColor": [
+      40,
+      40,
+      40
+    ],
+    "innerColor": [
+      240,
+      200,
+      40
+    ],
+    "cities": [
+      "Brussels"
+    ]
+  },
+  {
+    "name": "Luxembourg",
+    "cityStateType": "Militaristic",
+    "adjective": [
+      "Luxembourgish"
+    ],
+    "outerColor": [
+      60,
+      160,
+      220
+    ],
+    "innerColor": [
+      250,
+      250,
+      250
+    ],
+    "cities": [
+      "Luxembourg"
+    ]
+  },
+  {
+    "name": "Valletta",
+    "cityStateType": "Militaristic",
+    "adjective": [
+      "Maltese"
+    ],
+    "outerColor": [
+      200,
+      35,
+      45
+    ],
+    "innerColor": [
+      250,
+      250,
+      250
+    ],
+    "cities": [
+      "Valletta"
+    ]
+  },
+  {
+    "name": "Reykjavik",
+    "cityStateType": "Maritime",
+    "adjective": [
+      "Icelandic"
+    ],
+    "outerColor": [
+      30,
+      75,
+      160
+    ],
+    "innerColor": [
+      220,
+      40,
+      45
+    ],
+    "cities": [
+      "Reykjavik"
+    ]
+  },
+  {
+    "name": "Monaco",
+    "cityStateType": "Mercantile",
+    "adjective": [
+      "Monegasque"
+    ],
+    "outerColor": [
+      210,
+      35,
+      45
+    ],
+    "innerColor": [
+      250,
+      250,
+      250
+    ],
+    "cities": [
+      "Monaco"
+    ]
+  }
+]

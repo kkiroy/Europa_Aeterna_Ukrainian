@@ -1,0 +1,494 @@
+[
+  {
+    "name": "Palace",
+    "cost": 1,
+    "happiness": 1,
+    "production": 3,
+    "science": 3,
+    "gold": 3,
+    "culture": 1,
+    "cityStrength": 5,
+    "uniques": [
+      "Indicates the capital city",
+      "Destroyed when the city is captured",
+      "Cannot be built"
+    ]
+  },
+  {
+    "name": "Granary",
+    "cost": 60,
+    "maintenance": 1,
+    "food": 2,
+    "requiredTech": "Three-Field Rotation",
+    "uniques": [
+      "[+1 Food] from [Wheat] tiles worked by this city",
+      "[+1 Food] from [Cattle] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Monastery",
+    "cost": 65,
+    "maintenance": 1,
+    "culture": 2,
+    "science": 1,
+    "requiredTech": "Monastic Scriptoria",
+    "uniques": [
+      "[+1 Culture] from [Wine] tiles worked by this city",
+      "[+1 Food] from [Honey] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Palisade",
+    "cost": 65,
+    "cityStrength": 4,
+    "cityHealth": 50,
+    "requiredTech": "Carolingian Administration"
+  },
+  {
+    "name": "Blacksmith",
+    "cost": 75,
+    "maintenance": 1,
+    "production": 2,
+    "requiredTech": "Ironworking and Smithing",
+    "uniques": [
+      "[+1 Production] from [Iron] tiles worked by this city",
+      "[+15]% Production when constructing [Melee] units [in this city]"
+    ]
+  },
+  {
+    "name": "Harbor",
+    "cost": 80,
+    "maintenance": 1,
+    "gold": 1,
+    "requiredTech": "Early Seafaring",
+    "uniques": [
+      "Must be next to [Coast]",
+      "[+1 Production] from [Coast] tiles worked by this city",
+      "Connects trade routes over water"
+    ]
+  },
+  {
+    "name": "Stone Castle",
+    "cost": 120,
+    "cityStrength": 7,
+    "cityHealth": 75,
+    "requiredBuilding": "Palisade",
+    "requiredTech": "Stone Castles"
+  },
+  {
+    "name": "Market",
+    "cost": 110,
+    "gold": 2,
+    "requiredTech": "Hanseatic Commerce",
+    "uniques": [
+      "[+25]% [Gold]",
+      "[+1 Gold] from [Furs] tiles worked by this city",
+      "[+1 Gold] from [Amber] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Guild Hall",
+    "cost": 120,
+    "maintenance": 1,
+    "production": 2,
+    "gold": 1,
+    "requiredTech": "Craft Guilds",
+    "uniques": [
+      "[+1 Production] from [Wool] tiles worked by this city",
+      "[+1 Production] from [Ship Timber] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "University",
+    "cost": 140,
+    "maintenance": 2,
+    "science": 2,
+    "requiredBuilding": "Monastery",
+    "requiredTech": "Medieval Universities",
+    "uniques": [
+      "[+33]% [Science]",
+      "[+2 Science] from [Forest] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Tournament Grounds",
+    "cost": 130,
+    "maintenance": 1,
+    "happiness": 2,
+    "culture": 1,
+    "requiredTech": "Chivalry and Crusades",
+    "uniques": [
+      "[+15] XP for new [Mounted] units [in this city]"
+    ]
+  },
+  {
+    "name": "Bank",
+    "cost": 180,
+    "gold": 3,
+    "requiredBuilding": "Market",
+    "requiredTech": "Double-Entry Banking",
+    "uniques": [
+      "[+25]% [Gold]",
+      "[+1 Gold] from [Silver] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Printing House",
+    "cost": 190,
+    "maintenance": 1,
+    "culture": 2,
+    "science": 2,
+    "requiredTech": "Printing Press"
+  },
+  {
+    "name": "Academy of Arts",
+    "cost": 200,
+    "maintenance": 2,
+    "culture": 3,
+    "happiness": 1,
+    "requiredTech": "Renaissance Humanism"
+  },
+  {
+    "name": "Shipyard",
+    "cost": 190,
+    "maintenance": 1,
+    "production": 2,
+    "requiredBuilding": "Harbor",
+    "requiredTech": "Ocean Navigation",
+    "uniques": [
+      "Must be next to [Coast]",
+      "[+25]% Production when constructing [Water] units [in this city]",
+      "[+15] XP for new [Water] units [in this city]"
+    ]
+  },
+  {
+    "name": "Star Fortress",
+    "cost": 250,
+    "cityStrength": 10,
+    "cityHealth": 100,
+    "requiredBuilding": "Stone Castle",
+    "requiredTech": "Bastion Fortifications"
+  },
+  {
+    "name": "Workshop",
+    "cost": 240,
+    "maintenance": 2,
+    "production": 3,
+    "requiredBuilding": "Guild Hall",
+    "requiredTech": "Manufactories",
+    "uniques": [
+      "[+15]% [Production]"
+    ]
+  },
+  {
+    "name": "Trading Company Office",
+    "cost": 260,
+    "gold": 4,
+    "happiness": 1,
+    "requiredBuilding": "Bank",
+    "requiredTech": "Chartered Companies",
+    "uniques": [
+      "[+1 Gold] from [Silk] tiles worked by this city",
+      "[+1 Gold] from [Olives] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Observatory",
+    "cost": 270,
+    "maintenance": 2,
+    "science": 3,
+    "requiredBuilding": "University",
+    "requiredTech": "Scientific Revolution",
+    "uniques": [
+      "[+25]% [Science]"
+    ]
+  },
+  {
+    "name": "Stock Exchange",
+    "cost": 320,
+    "gold": 5,
+    "requiredBuilding": "Trading Company Office",
+    "requiredTech": "Stock Exchanges",
+    "uniques": [
+      "[+33]% [Gold]"
+    ]
+  },
+  {
+    "name": "Opera House",
+    "cost": 310,
+    "maintenance": 2,
+    "culture": 4,
+    "happiness": 2,
+    "requiredBuilding": "Academy of Arts",
+    "requiredTech": "Enlightenment Philosophy"
+  },
+  {
+    "name": "Military Academy",
+    "cost": 320,
+    "maintenance": 2,
+    "production": 2,
+    "requiredTech": "Linear Infantry",
+    "uniques": [
+      "[+15] XP for new [Military] units [in this city]"
+    ]
+  },
+  {
+    "name": "Factory",
+    "cost": 380,
+    "maintenance": 3,
+    "production": 5,
+    "requiredBuilding": "Workshop",
+    "requiredTech": "Steam Engine",
+    "requiredResource": "Coal",
+    "uniques": [
+      "[+25]% [Production]"
+    ]
+  },
+  {
+    "name": "Railway Station",
+    "cost": 390,
+    "maintenance": 2,
+    "production": 2,
+    "gold": 3,
+    "requiredTech": "Railways",
+    "uniques": [
+      "[+10]% [Production]",
+      "[+10]% [Gold]"
+    ]
+  },
+  {
+    "name": "Hospital",
+    "cost": 400,
+    "maintenance": 2,
+    "food": 4,
+    "happiness": 2,
+    "requiredTech": "Industrial Chemistry"
+  },
+  {
+    "name": "Parliament Hall",
+    "cost": 410,
+    "maintenance": 2,
+    "culture": 3,
+    "happiness": 3,
+    "requiredTech": "Nationalism and Constitutions"
+  },
+  {
+    "name": "Broadcast Tower",
+    "cost": 480,
+    "maintenance": 3,
+    "culture": 4,
+    "happiness": 2,
+    "requiredBuilding": "Opera House",
+    "requiredTech": "Mass Media and Radio",
+    "uniques": [
+      "[+33]% [Culture]"
+    ]
+  },
+  {
+    "name": "Airfield",
+    "cost": 470,
+    "maintenance": 2,
+    "production": 2,
+    "requiredTech": "Military Aviation",
+    "uniques": [
+      "[+25]% Production when constructing [Air] units [in this city]",
+      "[+15] XP for new [Air] units [in this city]"
+    ]
+  },
+  {
+    "name": "Radar Station",
+    "cost": 490,
+    "maintenance": 2,
+    "cityStrength": 12,
+    "science": 2,
+    "requiredTech": "Radar and Cryptography"
+  },
+  {
+    "name": "Nuclear Power Plant",
+    "cost": 580,
+    "maintenance": 3,
+    "production": 8,
+    "requiredBuilding": "Factory",
+    "requiredTech": "Nuclear Physics",
+    "requiredResource": "Uranium",
+    "uniques": [
+      "[+35]% [Production]"
+    ]
+  },
+  {
+    "name": "Research Lab",
+    "cost": 560,
+    "maintenance": 3,
+    "science": 5,
+    "requiredBuilding": "Observatory",
+    "requiredTech": "Automation and Electronics",
+    "uniques": [
+      "[+50]% [Science]"
+    ]
+  },
+  {
+    "name": "European Integration Center",
+    "cost": 600,
+    "maintenance": 2,
+    "gold": 5,
+    "culture": 4,
+    "happiness": 3,
+    "requiredTech": "European Common Market"
+  },
+  {
+    "name": "Aachen Cathedral",
+    "cost": 185,
+    "culture": 3,
+    "science": 2,
+    "happiness": 2,
+    "isWonder": true,
+    "requiredTech": "Carolingian Administration",
+    "uniques": [
+      "[+1 Culture] in all cities"
+    ]
+  },
+  {
+    "name": "Notre-Dame de Paris",
+    "cost": 350,
+    "culture": 4,
+    "happiness": 6,
+    "isWonder": true,
+    "requiredTech": "Stone Castles"
+  },
+  {
+    "name": "Uffizi Gallery",
+    "cost": 500,
+    "culture": 6,
+    "happiness": 3,
+    "isWonder": true,
+    "requiredTech": "Renaissance Humanism",
+    "uniques": [
+      "[+25]% [Culture] in all cities"
+    ]
+  },
+  {
+    "name": "Palace of Versailles",
+    "cost": 720,
+    "culture": 6,
+    "gold": 5,
+    "happiness": 4,
+    "isWonder": true,
+    "requiredTech": "Westphalian Diplomacy"
+  },
+  {
+    "name": "Eiffel Tower",
+    "cost": 1050,
+    "culture": 5,
+    "happiness": 8,
+    "isWonder": true,
+    "requiredTech": "Railways"
+  },
+  {
+    "name": "CERN Laboratory",
+    "cost": 1450,
+    "science": 10,
+    "isWonder": true,
+    "requiredTech": "Nuclear Physics",
+    "uniques": [
+      "[+25]% [Science] in all cities"
+    ]
+  },
+  {
+    "name": "Kontor",
+    "replaces": "Market",
+    "uniqueTo": "Hanseatic League",
+    "cost": 110,
+    "gold": 4,
+    "production": 1,
+    "requiredTech": "Hanseatic Commerce",
+    "uniques": [
+      "[+35]% [Gold]",
+      "[+1 Gold] from [Coast] tiles worked by this city"
+    ]
+  },
+  {
+    "name": "Veche Hall",
+    "replaces": "Guild Hall",
+    "uniqueTo": "Kievan Rus",
+    "cost": 120,
+    "production": 2,
+    "culture": 2,
+    "happiness": 1,
+    "requiredTech": "Craft Guilds"
+  },
+  {
+    "name": "Monte di Pieta",
+    "replaces": "Bank",
+    "uniqueTo": "Italian States",
+    "cost": 180,
+    "gold": 4,
+    "culture": 2,
+    "requiredBuilding": "Market",
+    "requiredTech": "Double-Entry Banking",
+    "uniques": [
+      "[+35]% [Gold]"
+    ]
+  },
+  {
+    "name": "Polder Windmill",
+    "replaces": "Workshop",
+    "uniqueTo": "United Provinces",
+    "cost": 240,
+    "production": 3,
+    "food": 2,
+    "gold": 2,
+    "requiredBuilding": "Guild Hall",
+    "requiredTech": "Manufactories",
+    "uniques": [
+      "[+20]% [Production]"
+    ]
+  },
+  {
+    "name": "Saline Saltworks",
+    "replaces": "Guild Hall",
+    "uniqueTo": "Polish-Lithuanian Commonwealth",
+    "cost": 120,
+    "production": 2,
+    "gold": 3,
+    "happiness": 1,
+    "requiredTech": "Craft Guilds"
+  },
+  {
+    "name": "Coffeehouse",
+    "replaces": "Opera House",
+    "uniqueTo": "Habsburg Empire",
+    "cost": 310,
+    "culture": 4,
+    "science": 3,
+    "happiness": 2,
+    "requiredBuilding": "Academy of Arts",
+    "requiredTech": "Enlightenment Philosophy"
+  },
+  {
+    "name": "Ruhr Steelworks",
+    "replaces": "Factory",
+    "uniqueTo": "Kingdom of Prussia",
+    "cost": 380,
+    "maintenance": 2,
+    "production": 7,
+    "requiredBuilding": "Workshop",
+    "requiredTech": "Steam Engine",
+    "requiredResource": "Coal",
+    "uniques": [
+      "[+35]% [Production]"
+    ]
+  },
+  {
+    "name": "Royal Observatory",
+    "replaces": "Observatory",
+    "uniqueTo": "Kingdom of England",
+    "cost": 270,
+    "science": 4,
+    "gold": 2,
+    "requiredBuilding": "University",
+    "requiredTech": "Scientific Revolution",
+    "uniques": [
+      "[+35]% [Science]"
+    ]
+  }
+]

@@ -1,0 +1,159 @@
+[
+  {
+    "name": "Grassland",
+    "type": "Land",
+    "food": 2,
+    "movementCost": 1,
+    "RGB": [
+      104,
+      159,
+      56
+    ]
+  },
+  {
+    "name": "Plains",
+    "type": "Land",
+    "food": 1,
+    "production": 1,
+    "movementCost": 1,
+    "RGB": [
+      175,
+      165,
+      90
+    ]
+  },
+  {
+    "name": "Tundra",
+    "type": "Land",
+    "food": 1,
+    "movementCost": 1,
+    "RGB": [
+      140,
+      155,
+      160
+    ]
+  },
+  {
+    "name": "Desert",
+    "type": "Land",
+    "movementCost": 1,
+    "RGB": [
+      220,
+      200,
+      130
+    ]
+  },
+  {
+    "name": "Snow",
+    "type": "Land",
+    "movementCost": 2,
+    "RGB": [
+      240,
+      245,
+      250
+    ]
+  },
+  {
+    "name": "Hill",
+    "type": "TerrainFeature",
+    "production": 2,
+    "movementCost": 2,
+    "defenceBonus": 0.25,
+    "occursOn": [
+      "Grassland",
+      "Plains",
+      "Tundra",
+      "Desert",
+      "Snow"
+    ],
+    "RGB": [
+      130,
+      120,
+      95
+    ],
+    "uniques": [
+      "Rough terrain",
+      "Blocks line of sight"
+    ]
+  },
+  {
+    "name": "Forest",
+    "type": "TerrainFeature",
+    "food": 1,
+    "production": 1,
+    "movementCost": 2,
+    "defenceBonus": 0.25,
+    "occursOn": [
+      "Grassland",
+      "Plains",
+      "Tundra",
+      "Hill"
+    ],
+    "RGB": [
+      45,
+      100,
+      45
+    ],
+    "uniques": [
+      "Rough terrain",
+      "Blocks line of sight"
+    ]
+  },
+  {
+    "name": "Marsh",
+    "type": "TerrainFeature",
+    "food": 1,
+    "movementCost": 3,
+    "defenceBonus": -0.15,
+    "occursOn": [
+      "Grassland"
+    ],
+    "RGB": [
+      80,
+      120,
+      100
+    ],
+    "uniques": [
+      "No city foundation"
+    ]
+  },
+  {
+    "name": "Coast",
+    "type": "Water",
+    "food": 1,
+    "gold": 1,
+    "movementCost": 1,
+    "RGB": [
+      60,
+      140,
+      200
+    ]
+  },
+  {
+    "name": "Ocean",
+    "type": "Water",
+    "food": 1,
+    "movementCost": 1,
+    "RGB": [
+      30,
+      80,
+      150
+    ]
+  },
+  {
+    "name": "Mountain",
+    "type": "Land",
+    "impassable": true,
+    "defenceBonus": 0.25,
+    "RGB": [
+      110,
+      105,
+      100
+    ],
+    "uniques": [
+      "Rough terrain",
+      "Blocks line of sight",
+      "Has no yield"
+    ]
+  }
+]

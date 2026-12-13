@@ -1,0 +1,345 @@
+[
+  {
+    "name": "Iron",
+    "resourceType": "Strategic",
+    "revealedBy": "Ironworking and Smithing",
+    "production": 1,
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Tundra",
+      "Plains"
+    ],
+    "improvement": "Mine",
+    "improvementStats": {
+      "production": 2
+    },
+    "majorDepositAmount": {
+      "sparse": 4,
+      "default": 6,
+      "abundant": 8
+    },
+    "minorDepositAmount": {
+      "sparse": 2,
+      "default": 3,
+      "abundant": 4
+    }
+  },
+  {
+    "name": "Horses",
+    "resourceType": "Strategic",
+    "revealedBy": "Three-Field Rotation",
+    "production": 1,
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Pasture",
+    "improvementStats": {
+      "production": 1,
+      "gold": 1
+    },
+    "majorDepositAmount": {
+      "sparse": 3,
+      "default": 5,
+      "abundant": 7
+    },
+    "minorDepositAmount": {
+      "sparse": 2,
+      "default": 3,
+      "abundant": 4
+    }
+  },
+  {
+    "name": "Ship Timber",
+    "resourceType": "Strategic",
+    "revealedBy": "Early Seafaring",
+    "production": 1,
+    "terrainsCanBeFoundOn": [
+      "Forest"
+    ],
+    "improvement": "Lumber Camp",
+    "improvementStats": {
+      "production": 2
+    },
+    "majorDepositAmount": {
+      "sparse": 4,
+      "default": 6,
+      "abundant": 8
+    },
+    "minorDepositAmount": {
+      "sparse": 2,
+      "default": 3,
+      "abundant": 4
+    }
+  },
+  {
+    "name": "Coal",
+    "resourceType": "Strategic",
+    "revealedBy": "Steam Engine",
+    "production": 1,
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland",
+      "Plains"
+    ],
+    "improvement": "Mine",
+    "improvementStats": {
+      "production": 3
+    },
+    "majorDepositAmount": {
+      "sparse": 4,
+      "default": 7,
+      "abundant": 10
+    },
+    "minorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 5
+    }
+  },
+  {
+    "name": "Oil",
+    "resourceType": "Strategic",
+    "revealedBy": "Industrial Chemistry",
+    "production": 1,
+    "terrainsCanBeFoundOn": [
+      "Coast",
+      "Tundra",
+      "Marsh",
+      "Plains"
+    ],
+    "improvement": "Oil Rig",
+    "improvementStats": {
+      "production": 3,
+      "gold": 2
+    },
+    "majorDepositAmount": {
+      "sparse": 4,
+      "default": 7,
+      "abundant": 10
+    },
+    "minorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 5
+    }
+  },
+  {
+    "name": "Uranium",
+    "resourceType": "Strategic",
+    "revealedBy": "Nuclear Physics",
+    "production": 2,
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Tundra",
+      "Forest"
+    ],
+    "improvement": "Mine",
+    "improvementStats": {
+      "production": 2,
+      "science": 2
+    },
+    "majorDepositAmount": {
+      "sparse": 2,
+      "default": 4,
+      "abundant": 6
+    },
+    "minorDepositAmount": {
+      "sparse": 1,
+      "default": 2,
+      "abundant": 3
+    }
+  },
+  {
+    "name": "Furs",
+    "resourceType": "Luxury",
+    "happiness": 4,
+    "gold": 2,
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Tundra"
+    ],
+    "improvement": "Hunting Lodge",
+    "improvementStats": {
+      "gold": 2,
+      "production": 1
+    }
+  },
+  {
+    "name": "Salt",
+    "resourceType": "Luxury",
+    "happiness": 4,
+    "food": 1,
+    "gold": 1,
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Hill"
+    ],
+    "improvement": "Mine",
+    "improvementStats": {
+      "food": 1,
+      "production": 1,
+      "gold": 1
+    }
+  },
+  {
+    "name": "Wine",
+    "resourceType": "Luxury",
+    "happiness": 4,
+    "gold": 2,
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Plains",
+      "Hill"
+    ],
+    "improvement": "Vineyard",
+    "improvementStats": {
+      "gold": 2,
+      "culture": 1
+    }
+  },
+  {
+    "name": "Wool",
+    "resourceType": "Luxury",
+    "happiness": 4,
+    "production": 1,
+    "gold": 1,
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Hill"
+    ],
+    "improvement": "Pasture",
+    "improvementStats": {
+      "production": 1,
+      "gold": 2
+    }
+  },
+  {
+    "name": "Silver",
+    "resourceType": "Luxury",
+    "happiness": 4,
+    "gold": 2,
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Tundra"
+    ],
+    "improvement": "Mine",
+    "improvementStats": {
+      "production": 1,
+      "gold": 2
+    }
+  },
+  {
+    "name": "Silk",
+    "resourceType": "Luxury",
+    "happiness": 4,
+    "gold": 2,
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Forest"
+    ],
+    "improvement": "Plantation",
+    "improvementStats": {
+      "gold": 3
+    }
+  },
+  {
+    "name": "Amber",
+    "resourceType": "Luxury",
+    "happiness": 4,
+    "gold": 2,
+    "terrainsCanBeFoundOn": [
+      "Coast",
+      "Forest"
+    ],
+    "improvement": "Trading Fair",
+    "improvementStats": {
+      "gold": 2,
+      "culture": 1
+    }
+  },
+  {
+    "name": "Olives",
+    "resourceType": "Luxury",
+    "happiness": 4,
+    "food": 1,
+    "gold": 1,
+    "terrainsCanBeFoundOn": [
+      "Grassland",
+      "Hill"
+    ],
+    "improvement": "Plantation",
+    "improvementStats": {
+      "food": 1,
+      "gold": 2
+    }
+  },
+  {
+    "name": "Wheat",
+    "resourceType": "Bonus",
+    "food": 1,
+    "terrainsCanBeFoundOn": [
+      "Plains",
+      "Grassland"
+    ],
+    "improvement": "Farm",
+    "improvementStats": {
+      "food": 2
+    }
+  },
+  {
+    "name": "Herring",
+    "resourceType": "Bonus",
+    "food": 1,
+    "gold": 1,
+    "terrainsCanBeFoundOn": [
+      "Coast"
+    ],
+    "improvement": "Fishing Boats",
+    "improvementStats": {
+      "food": 2,
+      "gold": 1
+    }
+  },
+  {
+    "name": "Honey",
+    "resourceType": "Bonus",
+    "food": 1,
+    "gold": 1,
+    "terrainsCanBeFoundOn": [
+      "Forest",
+      "Grassland"
+    ],
+    "improvement": "Hunting Lodge",
+    "improvementStats": {
+      "food": 1,
+      "gold": 1
+    }
+  },
+  {
+    "name": "Cattle",
+    "resourceType": "Bonus",
+    "food": 1,
+    "terrainsCanBeFoundOn": [
+      "Grassland"
+    ],
+    "improvement": "Pasture",
+    "improvementStats": {
+      "food": 1,
+      "production": 1
+    }
+  },
+  {
+    "name": "Stone",
+    "resourceType": "Bonus",
+    "production": 1,
+    "terrainsCanBeFoundOn": [
+      "Hill",
+      "Grassland"
+    ],
+    "improvement": "Quarry",
+    "improvementStats": {
+      "production": 2
+    }
+  }
+]

@@ -1,0 +1,567 @@
+[
+  {
+    "name": "Settler",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 106,
+    "uniques": [
+      "Founds a new city",
+      "Excess Food converted to Production when under construction",
+      "Requires at least [2] population"
+    ]
+  },
+  {
+    "name": "Worker",
+    "unitType": "Civilian",
+    "movement": 2,
+    "cost": 70,
+    "uniques": [
+      "Can build [Land] improvements on tiles"
+    ]
+  },
+  {
+    "name": "Work Boat",
+    "unitType": "Civilian",
+    "movement": 4,
+    "cost": 50,
+    "requiredTech": "Early Seafaring",
+    "uniques": [
+      "Can build [Water] improvements on tiles",
+      "Consumed when constructing an improvement"
+    ]
+  },
+  {
+    "name": "Levy Spearmen",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 8,
+    "cost": 40,
+    "obsoleteTech": "Feudalism",
+    "upgradesTo": "Man-at-Arms",
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>"
+    ]
+  },
+  {
+    "name": "Frankish Cavalry",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 11,
+    "cost": 65,
+    "requiredTech": "Carolingian Administration",
+    "requiredResource": "Horses",
+    "obsoleteTech": "Chivalry and Crusades",
+    "upgradesTo": "Feudal Knight",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus"
+    ]
+  },
+  {
+    "name": "Viking Longship",
+    "unitType": "Naval Melee",
+    "movement": 4,
+    "strength": 12,
+    "cost": 55,
+    "requiredTech": "Early Seafaring",
+    "obsoleteTech": "Ocean Navigation",
+    "upgradesTo": "Carrack",
+    "uniques": [
+      "Cannot end turn on [Ocean] tiles",
+      "Can embark and disembark without movement cost"
+    ]
+  },
+  {
+    "name": "Man-at-Arms",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 13,
+    "cost": 75,
+    "requiredTech": "Feudalism",
+    "requiredResource": "Iron",
+    "obsoleteTech": "Pike and Shot",
+    "upgradesTo": "Landsknecht Pikemen"
+  },
+  {
+    "name": "Feudal Knight",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 18,
+    "cost": 110,
+    "requiredTech": "Chivalry and Crusades",
+    "requiredResource": "Horses",
+    "obsoleteTech": "Plate Armor and Heraldry",
+    "upgradesTo": "Gendarme Heavy Cavalry",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus"
+    ]
+  },
+  {
+    "name": "Crossbowmen",
+    "unitType": "Archery",
+    "movement": 2,
+    "strength": 12,
+    "rangedStrength": 16,
+    "range": 2,
+    "cost": 95,
+    "requiredTech": "Crossbow Tactics",
+    "obsoleteTech": "Pike and Shot",
+    "upgradesTo": "Musketeer",
+    "uniques": [
+      "Never appears as a Barbarian unit"
+    ]
+  },
+  {
+    "name": "Trebuchet",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 10,
+    "rangedStrength": 18,
+    "range": 2,
+    "cost": 110,
+    "requiredTech": "Stone Castles",
+    "obsoleteTech": "Bombard Artillery",
+    "upgradesTo": "Bombard Cannon",
+    "uniques": [
+      "[+100]% Strength when attacking <vs [City] tiles>",
+      "Must set up to ranged attack"
+    ]
+  },
+  {
+    "name": "Hanseatic Cog",
+    "unitType": "Naval Melee",
+    "movement": 4,
+    "strength": 16,
+    "cost": 90,
+    "requiredTech": "Hanseatic Commerce",
+    "requiredResource": "Ship Timber",
+    "obsoleteTech": "Ocean Navigation",
+    "upgradesTo": "Carrack",
+    "uniques": [
+      "Cannot end turn on [Ocean] tiles"
+    ]
+  },
+  {
+    "name": "Landsknecht Pikemen",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 18,
+    "cost": 115,
+    "requiredTech": "Plate Armor and Heraldry",
+    "obsoleteTech": "Linear Infantry",
+    "upgradesTo": "Musketeer",
+    "uniques": [
+      "[+50]% Strength <vs [Mounted] units>"
+    ]
+  },
+  {
+    "name": "Gendarme Heavy Cavalry",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 24,
+    "cost": 150,
+    "requiredTech": "Plate Armor and Heraldry",
+    "requiredResource": "Horses",
+    "obsoleteTech": "Linear Infantry",
+    "upgradesTo": "Cuirassier",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus"
+    ]
+  },
+  {
+    "name": "Bombard Cannon",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 14,
+    "rangedStrength": 24,
+    "range": 2,
+    "cost": 150,
+    "requiredTech": "Bombard Artillery",
+    "requiredResource": "Iron",
+    "obsoleteTech": "Mobile Field Artillery",
+    "upgradesTo": "Field Artillery",
+    "uniques": [
+      "[+125]% Strength when attacking <vs [City] tiles>",
+      "Must set up to ranged attack"
+    ]
+  },
+  {
+    "name": "Carrack",
+    "unitType": "Naval Ranged",
+    "movement": 5,
+    "strength": 20,
+    "rangedStrength": 22,
+    "range": 2,
+    "cost": 145,
+    "requiredTech": "Ocean Navigation",
+    "requiredResource": "Ship Timber",
+    "obsoleteTech": "Ships of the Line",
+    "upgradesTo": "Ship of the Line"
+  },
+  {
+    "name": "Musketeer",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 24,
+    "cost": 165,
+    "requiredTech": "Pike and Shot",
+    "obsoleteTech": "Linear Infantry",
+    "upgradesTo": "Line Infantry"
+  },
+  {
+    "name": "Galleon",
+    "unitType": "Naval Ranged",
+    "movement": 5,
+    "strength": 25,
+    "rangedStrength": 28,
+    "range": 2,
+    "cost": 190,
+    "requiredTech": "Chartered Companies",
+    "requiredResource": "Ship Timber",
+    "obsoleteTech": "Ships of the Line",
+    "upgradesTo": "Ship of the Line"
+  },
+  {
+    "name": "Line Infantry",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 32,
+    "cost": 220,
+    "requiredTech": "Linear Infantry",
+    "obsoleteTech": "Rifled Firearms",
+    "upgradesTo": "Riflemen"
+  },
+  {
+    "name": "Cuirassier",
+    "unitType": "Mounted",
+    "movement": 4,
+    "strength": 34,
+    "cost": 240,
+    "requiredTech": "Linear Infantry",
+    "requiredResource": "Horses",
+    "obsoleteTech": "Armored Warfare",
+    "upgradesTo": "Landship Tank",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus"
+    ]
+  },
+  {
+    "name": "Field Artillery",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 20,
+    "rangedStrength": 34,
+    "range": 2,
+    "cost": 230,
+    "requiredTech": "Mobile Field Artillery",
+    "requiredResource": "Iron",
+    "obsoleteTech": "Trench and Siege Warfare",
+    "upgradesTo": "Heavy Howitzer",
+    "uniques": [
+      "[+125]% Strength when attacking <vs [City] tiles>",
+      "Must set up to ranged attack"
+    ]
+  },
+  {
+    "name": "Ship of the Line",
+    "unitType": "Naval Ranged",
+    "movement": 5,
+    "strength": 34,
+    "rangedStrength": 38,
+    "range": 2,
+    "cost": 260,
+    "requiredTech": "Ships of the Line",
+    "requiredResource": "Ship Timber",
+    "obsoleteTech": "Ironclad Fleets",
+    "upgradesTo": "Ironclad Battleship"
+  },
+  {
+    "name": "Riflemen",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 42,
+    "cost": 290,
+    "requiredTech": "Rifled Firearms",
+    "obsoleteTech": "Trench and Siege Warfare",
+    "upgradesTo": "Great War Infantry"
+  },
+  {
+    "name": "Ironclad Battleship",
+    "unitType": "Naval Ranged",
+    "movement": 5,
+    "strength": 48,
+    "rangedStrength": 52,
+    "range": 2,
+    "cost": 360,
+    "requiredTech": "Ironclad Fleets",
+    "requiredResource": "Coal",
+    "obsoleteTech": "Combustion Engine",
+    "upgradesTo": "Dreadnought"
+  },
+  {
+    "name": "Great War Infantry",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 54,
+    "cost": 360,
+    "requiredTech": "Trench and Siege Warfare",
+    "obsoleteTech": "Jet Propulsion",
+    "upgradesTo": "Modern Infantry"
+  },
+  {
+    "name": "Heavy Howitzer",
+    "unitType": "Siege",
+    "movement": 2,
+    "strength": 32,
+    "rangedStrength": 56,
+    "range": 3,
+    "cost": 380,
+    "requiredTech": "Trench and Siege Warfare",
+    "obsoleteTech": "Strategic Rocketry",
+    "upgradesTo": "Rocket Artillery",
+    "uniques": [
+      "[+150]% Strength when attacking <vs [City] tiles>",
+      "Indirect fire"
+    ]
+  },
+  {
+    "name": "Landship Tank",
+    "unitType": "Armor",
+    "movement": 4,
+    "strength": 64,
+    "cost": 430,
+    "requiredTech": "Armored Warfare",
+    "requiredResource": "Oil",
+    "obsoleteTech": "Jet Propulsion",
+    "upgradesTo": "Main Battle Tank",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus"
+    ]
+  },
+  {
+    "name": "Interceptor Biplane",
+    "unitType": "Fighter",
+    "movement": 2,
+    "strength": 45,
+    "rangedStrength": 45,
+    "range": 6,
+    "cost": 390,
+    "requiredTech": "Military Aviation",
+    "requiredResource": "Oil",
+    "obsoleteTech": "Jet Propulsion",
+    "upgradesTo": "Jet Fighter",
+    "uniques": [
+      "Can intercept air attacks"
+    ]
+  },
+  {
+    "name": "Dreadnought",
+    "unitType": "Naval Ranged",
+    "movement": 5,
+    "strength": 62,
+    "rangedStrength": 68,
+    "range": 3,
+    "cost": 460,
+    "requiredTech": "Combustion Engine",
+    "requiredResource": "Oil",
+    "upgradesTo": "Missile Cruiser"
+  },
+  {
+    "name": "Modern Infantry",
+    "unitType": "Gunpowder",
+    "movement": 3,
+    "strength": 75,
+    "cost": 480,
+    "requiredTech": "Automation and Electronics"
+  },
+  {
+    "name": "Main Battle Tank",
+    "unitType": "Armor",
+    "movement": 5,
+    "strength": 88,
+    "cost": 550,
+    "requiredTech": "Jet Propulsion",
+    "requiredResource": "Oil",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus"
+    ]
+  },
+  {
+    "name": "Rocket Artillery",
+    "unitType": "Siege",
+    "movement": 3,
+    "strength": 48,
+    "rangedStrength": 82,
+    "range": 3,
+    "cost": 520,
+    "requiredTech": "Strategic Rocketry",
+    "requiredResource": "Oil",
+    "uniques": [
+      "[+150]% Strength when attacking <vs [City] tiles>",
+      "Indirect fire"
+    ]
+  },
+  {
+    "name": "Jet Fighter",
+    "unitType": "Fighter",
+    "movement": 2,
+    "strength": 75,
+    "rangedStrength": 75,
+    "range": 10,
+    "cost": 540,
+    "requiredTech": "Jet Propulsion",
+    "requiredResource": "Oil",
+    "uniques": [
+      "Can intercept air attacks"
+    ]
+  },
+  {
+    "name": "Missile Cruiser",
+    "unitType": "Naval Ranged",
+    "movement": 6,
+    "strength": 82,
+    "rangedStrength": 88,
+    "range": 3,
+    "cost": 600,
+    "requiredTech": "Strategic Rocketry",
+    "requiredResource": "Oil",
+    "uniques": [
+      "Indirect fire"
+    ]
+  },
+  {
+    "name": "Tercio Pikemen",
+    "replaces": "Musketeer",
+    "uniqueTo": "Kingdom of Spain",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 27,
+    "cost": 165,
+    "requiredTech": "Pike and Shot",
+    "obsoleteTech": "Linear Infantry",
+    "upgradesTo": "Line Infantry",
+    "uniques": [
+      "[+35]% Strength <vs [Mounted] units>"
+    ]
+  },
+  {
+    "name": "Old Guard",
+    "replaces": "Line Infantry",
+    "uniqueTo": "Kingdom of France",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 36,
+    "cost": 220,
+    "requiredTech": "Linear Infantry",
+    "obsoleteTech": "Rifled Firearms",
+    "upgradesTo": "Riflemen",
+    "uniques": [
+      "[+15]% Strength when attacking"
+    ]
+  },
+  {
+    "name": "Varangian Guard",
+    "replaces": "Man-at-Arms",
+    "uniqueTo": "Byzantine Empire",
+    "unitType": "Melee",
+    "movement": 2,
+    "strength": 16,
+    "cost": 75,
+    "requiredTech": "Feudalism",
+    "requiredResource": "Iron",
+    "obsoleteTech": "Pike and Shot",
+    "upgradesTo": "Landsknecht Pikemen",
+    "uniques": [
+      "[+20]% Strength in friendly territory"
+    ]
+  },
+  {
+    "name": "Winged Hussar",
+    "replaces": "Gendarme Heavy Cavalry",
+    "uniqueTo": "Polish-Lithuanian Commonwealth",
+    "unitType": "Mounted",
+    "movement": 5,
+    "strength": 28,
+    "cost": 150,
+    "requiredTech": "Plate Armor and Heraldry",
+    "requiredResource": "Horses",
+    "obsoleteTech": "Linear Infantry",
+    "upgradesTo": "Cuirassier",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "[+25]% Strength when attacking"
+    ]
+  },
+  {
+    "name": "Carolean Infantry",
+    "replaces": "Line Infantry",
+    "uniqueTo": "Kingdom of Sweden",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 35,
+    "cost": 220,
+    "requiredTech": "Linear Infantry",
+    "obsoleteTech": "Rifled Firearms",
+    "upgradesTo": "Riflemen",
+    "uniques": [
+      "Unit will heal every turn, even if it performs an action"
+    ]
+  },
+  {
+    "name": "Janissary Corps",
+    "replaces": "Musketeer",
+    "uniqueTo": "Ottoman Empire",
+    "unitType": "Gunpowder",
+    "movement": 2,
+    "strength": 26,
+    "cost": 165,
+    "requiredTech": "Pike and Shot",
+    "obsoleteTech": "Linear Infantry",
+    "upgradesTo": "Line Infantry",
+    "uniques": [
+      "Heals [25] damage if it kills a unit"
+    ]
+  },
+  {
+    "name": "Zaporozhian Cossack",
+    "replaces": "Cuirassier",
+    "uniqueTo": "Cossack Hetmanate",
+    "unitType": "Mounted",
+    "movement": 5,
+    "strength": 37,
+    "cost": 240,
+    "requiredTech": "Linear Infantry",
+    "requiredResource": "Horses",
+    "obsoleteTech": "Armored Warfare",
+    "upgradesTo": "Landship Tank",
+    "uniques": [
+      "Can move after attacking",
+      "No defensive terrain bonus",
+      "[+20]% Strength <vs [Open] tiles>"
+    ]
+  },
+  {
+    "name": "Caravel Explorer",
+    "replaces": "Carrack",
+    "uniqueTo": "Kingdom of Portugal",
+    "unitType": "Naval Ranged",
+    "movement": 6,
+    "strength": 22,
+    "rangedStrength": 24,
+    "range": 2,
+    "cost": 145,
+    "requiredTech": "Ocean Navigation",
+    "requiredResource": "Ship Timber",
+    "obsoleteTech": "Ships of the Line",
+    "upgradesTo": "Ship of the Line",
+    "uniques": [
+      "[+1] Sight"
+    ]
+  }
+]

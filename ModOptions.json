@@ -1,0 +1,32 @@
+{
+  "isBaseRuleset": true,
+  "techTreeLayout": "LeftToRight",
+  "constants": {
+    "maxXPfromBarbarians": 30,
+    "cityStrengthBase": 8,
+    "cityStrengthPerPop": 0.4,
+    "cityStrengthFromTechsMultiplier": 5.5,
+    "cityStrengthFromTechsExponent": 2.8,
+    "cityStrengthFromTechsStart": 10,
+    "minimalCityDistance": 3,
+    "minimalCityDistanceOnDifferentContinents": 2,
+    "baseCityBombardRange": 2,
+    "naturalWonderCountMultiplier": 0.12,
+    "naturalWonderCountAddedConstant": 2,
+    "ancientRuinsCountMultiplier": 0.5,
+    "spawnIceBelowLatitude": 0.85,
+    "spawnTundraBelowLatitude": 0.65,
+    "spawnDesertBelowLatitude": 0.25,
+    "maxImprovementLevel": 1,
+    "defaultUpgradeUnit": "Modern Infantry",
+    "workBoatsCanEnterDeepOcean": false,
+    "startingLocationRetryCount": 2000,
+    "goldGiftDegradationMultiplier": 1.0,
+    "religiousUnitFaithCostMultiplier": 1.0
+  },
+  "uniques": [
+    "All units can embark",
+    "Enables conversion of city production to [Gold] upon researching [Hanseatic Commerce]",
+    "Enables conversion of city production to [Science] upon researching [Renaissance Humanism]"
+  ]
+}

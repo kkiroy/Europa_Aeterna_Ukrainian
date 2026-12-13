@@ -1,0 +1,192 @@
+[
+  {
+    "name": "Shock I",
+    "prerequisites": [],
+    "unitTypes": [
+      "Melee",
+      "Mounted",
+      "Armor"
+    ],
+    "uniques": [
+      "[+15]% Strength <vs [Open] tiles>"
+    ]
+  },
+  {
+    "name": "Shock II",
+    "prerequisites": [
+      "Shock I"
+    ],
+    "unitTypes": [
+      "Melee",
+      "Mounted",
+      "Armor"
+    ],
+    "uniques": [
+      "[+15]% Strength <vs [Open] tiles>"
+    ]
+  },
+  {
+    "name": "Drill I",
+    "prerequisites": [],
+    "unitTypes": [
+      "Melee",
+      "Mounted",
+      "Armor"
+    ],
+    "uniques": [
+      "[+15]% Strength <vs [Rough] tiles>"
+    ]
+  },
+  {
+    "name": "Drill II",
+    "prerequisites": [
+      "Drill I"
+    ],
+    "unitTypes": [
+      "Melee",
+      "Mounted",
+      "Armor"
+    ],
+    "uniques": [
+      "[+15]% Strength <vs [Rough] tiles>"
+    ]
+  },
+  {
+    "name": "Accuracy I",
+    "prerequisites": [],
+    "unitTypes": [
+      "Archery",
+      "Gunpowder",
+      "Siege"
+    ],
+    "uniques": [
+      "[+15]% Strength when attacking <vs [Open] tiles>"
+    ]
+  },
+  {
+    "name": "Barrage I",
+    "prerequisites": [],
+    "unitTypes": [
+      "Archery",
+      "Gunpowder",
+      "Siege"
+    ],
+    "uniques": [
+      "[+15]% Strength when attacking <vs [Rough] tiles>"
+    ]
+  },
+  {
+    "name": "Siege Expert",
+    "prerequisites": [
+      "Accuracy I",
+      "Barrage I"
+    ],
+    "unitTypes": [
+      "Siege"
+    ],
+    "uniques": [
+      "[+33]% Strength when attacking <vs [City] tiles>"
+    ]
+  },
+  {
+    "name": "Boarding Party I",
+    "prerequisites": [],
+    "unitTypes": [
+      "Naval Melee"
+    ],
+    "uniques": [
+      "[+15]% Strength when attacking"
+    ]
+  },
+  {
+    "name": "Targeting I",
+    "prerequisites": [],
+    "unitTypes": [
+      "Naval Ranged",
+      "Submarine"
+    ],
+    "uniques": [
+      "[+15]% Strength when attacking"
+    ]
+  },
+  {
+    "name": "Dogfighting I",
+    "prerequisites": [],
+    "unitTypes": [
+      "Fighter"
+    ],
+    "uniques": [
+      "[+33]% Strength when intercepting"
+    ]
+  },
+  {
+    "name": "Bombardment I",
+    "prerequisites": [],
+    "unitTypes": [
+      "Bomber"
+    ],
+    "uniques": [
+      "[+33]% Strength when attacking <vs [Land] units>"
+    ]
+  },
+  {
+    "name": "Medic",
+    "prerequisites": [
+      "Shock I",
+      "Drill I"
+    ],
+    "unitTypes": [
+      "Melee",
+      "Gunpowder",
+      "Mounted"
+    ],
+    "uniques": [
+      "All adjacent units heal [+5] HP per turn when healing"
+    ]
+  },
+  {
+    "name": "Amphibious",
+    "prerequisites": [
+      "Shock I",
+      "Drill I"
+    ],
+    "unitTypes": [
+      "Melee",
+      "Gunpowder"
+    ],
+    "uniques": [
+      "Eliminates combat penalty for attacking from the sea",
+      "Eliminates combat penalty for attacking over a river"
+    ]
+  },
+  {
+    "name": "Blitz",
+    "prerequisites": [
+      "Shock II",
+      "Drill II"
+    ],
+    "unitTypes": [
+      "Mounted",
+      "Armor"
+    ],
+    "uniques": [
+      "[1] additional attacks per turn",
+      "Can move after attacking"
+    ]
+  },
+  {
+    "name": "March",
+    "prerequisites": [
+      "Shock II",
+      "Drill II"
+    ],
+    "unitTypes": [
+      "Melee",
+      "Gunpowder",
+      "Armor"
+    ],
+    "uniques": [
+      "Unit will heal every turn, even if it performs an action"
+    ]
+  }
+]

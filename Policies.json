@@ -1,0 +1,471 @@
+[
+  {
+    "name": "Feudal Order",
+    "era": "Early Middle Ages",
+    "priorPolicyNames": [],
+    "uniques": [
+      "[+15]% Production when constructing wonders",
+      "[+2 Culture] in capital"
+    ],
+    "policies": [
+      {
+        "name": "Vassalage Oaths",
+        "row": 1,
+        "column": 1,
+        "requires": [],
+        "uniques": [
+          "[+1 Production] in all cities",
+          "[-15]% Gold cost of upgrading military units"
+        ]
+      },
+      {
+        "name": "Manorial Courts",
+        "row": 1,
+        "column": 3,
+        "requires": [],
+        "uniques": [
+          "[+1 Food] from [Feudal Manor] tiles"
+        ]
+      },
+      {
+        "name": "Chivalric Code",
+        "row": 2,
+        "column": 1,
+        "requires": [
+          "Vassalage Oaths"
+        ],
+        "uniques": [
+          "[+15]% Production when constructing [Mounted] units"
+        ]
+      },
+      {
+        "name": "Royal Demesne",
+        "row": 2,
+        "column": 3,
+        "requires": [
+          "Manorial Courts"
+        ],
+        "uniques": [
+          "[+2 Gold] in capital",
+          "[+1 Happiness] per [4] population in capital"
+        ]
+      },
+      {
+        "name": "Castellan Network",
+        "row": 3,
+        "column": 2,
+        "requires": [
+          "Chivalric Code",
+          "Royal Demesne"
+        ],
+        "uniques": [
+          "[+25]% City Strength",
+          "Military units gain [+25]% XP from combat"
+        ]
+      },
+      {
+        "name": "Feudal Order Complete",
+        "requires": [
+          "Vassalage Oaths",
+          "Manorial Courts",
+          "Chivalric Code",
+          "Royal Demesne",
+          "Castellan Network"
+        ],
+        "uniques": [
+          "[+15]% [Food] in all cities",
+          "[+1 Culture] from [Feudal Manor] tiles"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Mercantile Guilds",
+    "era": "High Middle Ages",
+    "priorPolicyNames": [],
+    "uniques": [
+      "[+10]% [Gold] in all cities"
+    ],
+    "policies": [
+      {
+        "name": "Hanseatic Charters",
+        "row": 1,
+        "column": 1,
+        "requires": [],
+        "uniques": [
+          "[+1 Gold] from [Coast] tiles",
+          "[+25]% Production when constructing [Water] units"
+        ]
+      },
+      {
+        "name": "Urban Craft Standards",
+        "row": 1,
+        "column": 3,
+        "requires": [],
+        "uniques": [
+          "[+1 Production] from [Guild Hall]"
+        ]
+      },
+      {
+        "name": "Trade Fair Privileges",
+        "row": 2,
+        "column": 2,
+        "requires": [
+          "Hanseatic Charters",
+          "Urban Craft Standards"
+        ],
+        "uniques": [
+          "[+2 Gold] from [Trading Fair] tiles"
+        ]
+      },
+      {
+        "name": "Bills of Exchange",
+        "row": 3,
+        "column": 1,
+        "requires": [
+          "Trade Fair Privileges"
+        ],
+        "uniques": [
+          "[+15]% [Gold] in all cities"
+        ]
+      },
+      {
+        "name": "Maritime Insurance",
+        "row": 3,
+        "column": 3,
+        "requires": [
+          "Trade Fair Privileges"
+        ],
+        "uniques": [
+          "[+1] Movement for all [Water] units",
+          "[+2 Gold] from [Harbor]"
+        ]
+      },
+      {
+        "name": "Mercantile Guilds Complete",
+        "requires": [
+          "Hanseatic Charters",
+          "Urban Craft Standards",
+          "Trade Fair Privileges",
+          "Bills of Exchange",
+          "Maritime Insurance"
+        ],
+        "uniques": [
+          "[+25]% [Gold] in capital",
+          "[+1 Happiness] from every luxury resource"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Renaissance Patronage",
+    "era": "Late Middle Ages and Renaissance",
+    "priorPolicyNames": [],
+    "uniques": [
+      "[+2 Culture] in all cities"
+    ],
+    "policies": [
+      {
+        "name": "Civic Humanism",
+        "row": 1,
+        "column": 2,
+        "requires": [],
+        "uniques": [
+          "[+15]% [Culture] in all cities"
+        ]
+      },
+      {
+        "name": "Princely Academies",
+        "row": 2,
+        "column": 1,
+        "requires": [
+          "Civic Humanism"
+        ],
+        "uniques": [
+          "[+2 Science] from [Academy of Arts]"
+        ]
+      },
+      {
+        "name": "Printing Monopoly",
+        "row": 2,
+        "column": 3,
+        "requires": [
+          "Civic Humanism"
+        ],
+        "uniques": [
+          "[+15]% [Science] in all cities"
+        ]
+      },
+      {
+        "name": "Architectural Splendor",
+        "row": 3,
+        "column": 1,
+        "requires": [
+          "Princely Academies"
+        ],
+        "uniques": [
+          "[+20]% Production when constructing wonders"
+        ]
+      },
+      {
+        "name": "Diplomatic Envoys",
+        "row": 3,
+        "column": 3,
+        "requires": [
+          "Printing Monopoly"
+        ],
+        "uniques": [
+          "Resting point for Influence with City-States is increased by [15]"
+        ]
+      },
+      {
+        "name": "Renaissance Patronage Complete",
+        "requires": [
+          "Civic Humanism",
+          "Princely Academies",
+          "Printing Monopoly",
+          "Architectural Splendor",
+          "Diplomatic Envoys"
+        ],
+        "uniques": [
+          "[+20]% [Science] in capital",
+          "[+20]% [Culture] in capital"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Enlightened Absolutism",
+    "era": "Early Modern Era",
+    "priorPolicyNames": [],
+    "uniques": [
+      "[-15]% Unhappiness from [Population] in all cities"
+    ],
+    "policies": [
+      {
+        "name": "State Mercantilist Policy",
+        "row": 1,
+        "column": 1,
+        "requires": [],
+        "uniques": [
+          "[+3 Gold] in capital",
+          "[+1 Production] from [Workshop]"
+        ]
+      },
+      {
+        "name": "Standing Royal Army",
+        "row": 1,
+        "column": 3,
+        "requires": [],
+        "uniques": [
+          "[-20]% maintenance cost for units"
+        ]
+      },
+      {
+        "name": "Codified Civil Law",
+        "row": 2,
+        "column": 2,
+        "requires": [
+          "State Mercantilist Policy",
+          "Standing Royal Army"
+        ],
+        "uniques": [
+          "[+1 Happiness] in all cities",
+          "[-25]% Unhappiness from [Occupied] cities"
+        ]
+      },
+      {
+        "name": "Royal Academy of Sciences",
+        "row": 3,
+        "column": 1,
+        "requires": [
+          "Codified Civil Law"
+        ],
+        "uniques": [
+          "[+2 Science] from [Observatory]"
+        ]
+      },
+      {
+        "name": "Cabinet Diplomacy",
+        "row": 3,
+        "column": 3,
+        "requires": [
+          "Codified Civil Law"
+        ],
+        "uniques": [
+          "[+15]% Strength for all military units"
+        ]
+      },
+      {
+        "name": "Enlightened Absolutism Complete",
+        "requires": [
+          "State Mercantilist Policy",
+          "Standing Royal Army",
+          "Codified Civil Law",
+          "Royal Academy of Sciences",
+          "Cabinet Diplomacy"
+        ],
+        "uniques": [
+          "[+15]% [Production] in all cities",
+          "[+2 Happiness] in all cities"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Industrial Capitalism",
+    "era": "Industrial Era",
+    "priorPolicyNames": [],
+    "uniques": [
+      "[+10]% [Production] in all cities"
+    ],
+    "policies": [
+      {
+        "name": "Free Trade Doctrines",
+        "row": 1,
+        "column": 1,
+        "requires": [],
+        "uniques": [
+          "[+20]% [Gold] in all cities"
+        ]
+      },
+      {
+        "name": "Railway Concessions",
+        "row": 1,
+        "column": 3,
+        "requires": [],
+        "uniques": [
+          "[-50]% maintenance cost for roads and railroads"
+        ]
+      },
+      {
+        "name": "Joint-Stock Industry",
+        "row": 2,
+        "column": 2,
+        "requires": [
+          "Free Trade Doctrines",
+          "Railway Concessions"
+        ],
+        "uniques": [
+          "[+2 Production] from [Factory]"
+        ]
+      },
+      {
+        "name": "Polytechnic Institutes",
+        "row": 3,
+        "column": 1,
+        "requires": [
+          "Joint-Stock Industry"
+        ],
+        "uniques": [
+          "[+25]% [Science] in cities with a [Factory]"
+        ]
+      },
+      {
+        "name": "Imperial Logistics",
+        "row": 3,
+        "column": 3,
+        "requires": [
+          "Joint-Stock Industry"
+        ],
+        "uniques": [
+          "[+25]% Production when constructing [Armor] units"
+        ]
+      },
+      {
+        "name": "Industrial Capitalism Complete",
+        "requires": [
+          "Free Trade Doctrines",
+          "Railway Concessions",
+          "Joint-Stock Industry",
+          "Polytechnic Institutes",
+          "Imperial Logistics"
+        ],
+        "uniques": [
+          "[+20]% [Production] in all cities",
+          "[+20]% [Gold] in all cities"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "European Social Democracy",
+    "era": "Age of World Wars",
+    "priorPolicyNames": [],
+    "uniques": [
+      "[+2 Happiness] in all cities"
+    ],
+    "policies": [
+      {
+        "name": "Universal Suffrage",
+        "row": 1,
+        "column": 1,
+        "requires": [],
+        "uniques": [
+          "[+2 Culture] in all cities",
+          "[+1 Happiness] from [Parliament Hall]"
+        ]
+      },
+      {
+        "name": "Public Healthcare System",
+        "row": 1,
+        "column": 3,
+        "requires": [],
+        "uniques": [
+          "[+2 Food] from [Hospital]",
+          "[+1 Happiness] from [Hospital]"
+        ]
+      },
+      {
+        "name": "Social Market Economy",
+        "row": 2,
+        "column": 2,
+        "requires": [
+          "Universal Suffrage",
+          "Public Healthcare System"
+        ],
+        "uniques": [
+          "[+15]% [Production] in all cities",
+          "[+15]% [Food] in all cities"
+        ]
+      },
+      {
+        "name": "Collective Security Pact",
+        "row": 3,
+        "column": 1,
+        "requires": [
+          "Social Market Economy"
+        ],
+        "uniques": [
+          "[+20]% Strength when fighting in friendly territory"
+        ]
+      },
+      {
+        "name": "Continental Integration",
+        "row": 3,
+        "column": 3,
+        "requires": [
+          "Social Market Economy"
+        ],
+        "uniques": [
+          "[+25]% [Science] in all cities",
+          "Resting point for Influence with City-States is increased by [20]"
+        ]
+      },
+      {
+        "name": "European Social Democracy Complete",
+        "requires": [
+          "Universal Suffrage",
+          "Public Healthcare System",
+          "Social Market Economy",
+          "Collective Security Pact",
+          "Continental Integration"
+        ],
+        "uniques": [
+          "[+4 Happiness] in all cities",
+          "[+25]% [Culture] in all cities"
+        ]
+      }
+    ]
+  }
+]
