@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Civilian",
+    "movementType": "Land",
+    "uniques": [
+      "Civilian unit",
+      "Can pass through impassable tiles"
+    ]
+  },
+  {
+    "name": "Melee",
+    "movementType": "Land"
+  },
+  {
+    "name": "Mounted",
+    "movementType": "Land"
+  },
+  {
+    "name": "Archery",
+    "movementType": "Land",
+    "uniques": [
+      "Ranged unit"
+    ]
+  },
+  {
+    "name": "Siege",
+    "movementType": "Land",
+    "uniques": [
+      "Ranged unit"
+    ]
+  },
+  {
+    "name": "Gunpowder",
+    "movementType": "Land"
+  },
+  {
+    "name": "Armor",
+    "movementType": "Land"
+  },
+  {
+    "name": "Naval Melee",
+    "movementType": "Water",
+    "uniques": [
+      "Can enter deep ocean"
+    ]
+  },
+  {
+    "name": "Naval Ranged",
+    "movementType": "Water",
+    "uniques": [
+      "Ranged unit",
+      "Can enter deep ocean"
+    ]
+  },
+  {
+    "name": "Fighter",
+    "movementType": "Air",
+    "uniques": [
+      "Ranged unit"
+    ]
+  }
+]

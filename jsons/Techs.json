@@ -1,563 +1,563 @@
 [
   {
-    "name": "Carolingian Administration",
+    "columnNumber": 1,
     "era": "Early Middle Ages",
-    "cost": 40,
-    "column": 1,
-    "row": 1,
-    "prerequisites": [],
-    "quote": "Order in the realm begins with the written capitulary and the count's seal."
+    "techCost": 40,
+    "buildingCost": 60,
+    "wonderCost": 185,
+    "techs": [
+      {
+        "name": "Carolingian Administration",
+        "row": 1,
+        "prerequisites": [],
+        "quote": "Order in the realm begins with the written capitulary and the count's seal."
+      },
+      {
+        "name": "Three-Field Rotation",
+        "row": 3,
+        "prerequisites": [],
+        "quote": "One field for winter grain, one for spring oats, and one left to rest."
+      },
+      {
+        "name": "Early Seafaring",
+        "row": 5,
+        "prerequisites": [],
+        "quote": "Clinker-built hulls carried Norsemen and merchants across the northern seas."
+      }
+    ]
   },
   {
-    "name": "Three-Field Rotation",
+    "columnNumber": 2,
     "era": "Early Middle Ages",
-    "cost": 40,
-    "column": 1,
-    "row": 3,
-    "prerequisites": [],
-    "quote": "One field for winter grain, one for spring oats, and one left to rest."
+    "techCost": 65,
+    "buildingCost": 65,
+    "wonderCost": 240,
+    "techs": [
+      {
+        "name": "Feudalism",
+        "row": 2,
+        "prerequisites": [
+          "Carolingian Administration",
+          "Three-Field Rotation"
+        ],
+        "quote": "Land held by oath of fealty bound lord and vassal in mutual defense."
+      },
+      {
+        "name": "Monastic Scriptoria",
+        "row": 4,
+        "prerequisites": [
+          "Carolingian Administration"
+        ],
+        "quote": "By candlelight in silent cloisters, scribes preserved the memory of antiquity."
+      },
+      {
+        "name": "Ironworking and Smithing",
+        "row": 6,
+        "prerequisites": [
+          "Three-Field Rotation",
+          "Early Seafaring"
+        ],
+        "quote": "Bloomery furnaces and anvil-forged steel armed the kingdoms of Europe."
+      }
+    ]
   },
   {
-    "name": "Early Seafaring",
-    "era": "Early Middle Ages",
-    "cost": 40,
-    "column": 1,
-    "row": 5,
-    "prerequisites": [],
-    "quote": "Clinker-built hulls carried Norsemen and merchants across the northern seas."
-  },
-  {
-    "name": "Feudalism",
-    "era": "Early Middle Ages",
-    "cost": 65,
-    "column": 2,
-    "row": 2,
-    "prerequisites": [
-      "Carolingian Administration",
-      "Three-Field Rotation"
-    ],
-    "quote": "Land held by oath of fealty bound lord and vassal in mutual defense."
-  },
-  {
-    "name": "Monastic Scriptoria",
-    "era": "Early Middle Ages",
-    "cost": 65,
-    "column": 2,
-    "row": 4,
-    "prerequisites": [
-      "Carolingian Administration"
-    ],
-    "quote": "By candlelight in silent cloisters, scribes preserved the memory of antiquity."
-  },
-  {
-    "name": "Ironworking and Smithing",
-    "era": "Early Middle Ages",
-    "cost": 65,
-    "column": 2,
-    "row": 6,
-    "prerequisites": [
-      "Three-Field Rotation",
-      "Early Seafaring"
-    ],
-    "quote": "Bloomery furnaces and anvil-forged steel armed the kingdoms of Europe."
-  },
-  {
-    "name": "Chivalry and Crusades",
+    "columnNumber": 3,
     "era": "High Middle Ages",
-    "cost": 100,
-    "column": 3,
-    "row": 1,
-    "prerequisites": [
-      "Feudalism",
-      "Ironworking and Smithing"
-    ],
-    "quote": "Heavy lance and mail hauberk crowned the armored knight as master of the field."
+    "techCost": 100,
+    "buildingCost": 120,
+    "wonderCost": 350,
+    "techs": [
+      {
+        "name": "Chivalry and Crusades",
+        "row": 1,
+        "prerequisites": [
+          "Feudalism",
+          "Ironworking and Smithing"
+        ],
+        "quote": "Heavy lance and mail hauberk crowned the armored knight as master of the field."
+      },
+      {
+        "name": "Stone Castles",
+        "row": 3,
+        "prerequisites": [
+          "Feudalism"
+        ],
+        "quote": "Curtain walls and concentric keeps turned every strategic pass into a fortress."
+      },
+      {
+        "name": "Craft Guilds",
+        "row": 5,
+        "prerequisites": [
+          "Ironworking and Smithing",
+          "Monastic Scriptoria"
+        ],
+        "quote": "Apprentice, journeyman, and master upheld the standards of urban craftsmanship."
+      }
+    ]
   },
   {
-    "name": "Stone Castles",
+    "columnNumber": 4,
     "era": "High Middle Ages",
-    "cost": 100,
-    "column": 3,
-    "row": 3,
-    "prerequisites": [
-      "Feudalism"
-    ],
-    "quote": "Curtain walls and concentric keeps turned every strategic pass into a fortress."
+    "techCost": 140,
+    "buildingCost": 110,
+    "wonderCost": 400,
+    "techs": [
+      {
+        "name": "Medieval Universities",
+        "row": 2,
+        "prerequisites": [
+          "Monastic Scriptoria"
+        ],
+        "quote": "From Bologna to Paris, scholars debated law, theology, and natural philosophy."
+      },
+      {
+        "name": "Hanseatic Commerce",
+        "row": 4,
+        "prerequisites": [
+          "Craft Guilds",
+          "Early Seafaring"
+        ],
+        "quote": "Cogs laden with timber, herring, fur, and silver linked Bruges to Novgorod."
+      },
+      {
+        "name": "Crossbow Tactics",
+        "row": 6,
+        "prerequisites": [
+          "Stone Castles",
+          "Ironworking and Smithing"
+        ],
+        "quote": "Steel-prodded bolts pierced plate and mail with deadly precision."
+      }
+    ]
   },
   {
-    "name": "Craft Guilds",
-    "era": "High Middle Ages",
-    "cost": 100,
-    "column": 3,
-    "row": 5,
-    "prerequisites": [
-      "Ironworking and Smithing",
-      "Monastic Scriptoria"
-    ],
-    "quote": "Apprentice, journeyman, and master upheld the standards of urban craftsmanship."
-  },
-  {
-    "name": "Medieval Universities",
-    "era": "High Middle Ages",
-    "cost": 140,
-    "column": 4,
-    "row": 2,
-    "prerequisites": [
-      "Monastic Scriptoria"
-    ],
-    "quote": "From Bologna to Paris, scholars debated law, theology, and natural philosophy."
-  },
-  {
-    "name": "Hanseatic Commerce",
-    "era": "High Middle Ages",
-    "cost": 140,
-    "column": 4,
-    "row": 4,
-    "prerequisites": [
-      "Craft Guilds",
-      "Early Seafaring"
-    ],
-    "quote": "Cogs laden with timber, herring, fur, and silver linked Bruges to Novgorod."
-  },
-  {
-    "name": "Crossbow Tactics",
-    "era": "High Middle Ages",
-    "cost": 140,
-    "column": 4,
-    "row": 6,
-    "prerequisites": [
-      "Stone Castles",
-      "Ironworking and Smithing"
-    ],
-    "quote": "Steel-prodded bolts pierced plate and mail with deadly precision."
-  },
-  {
-    "name": "Plate Armor and Heraldry",
+    "columnNumber": 5,
     "era": "Late Middle Ages and Renaissance",
-    "cost": 200,
-    "column": 5,
-    "row": 1,
-    "prerequisites": [
-      "Chivalry and Crusades",
-      "Craft Guilds"
-    ],
-    "quote": "Articulated steel plates turned the warrior into a gleaming monument of nobility."
+    "techCost": 200,
+    "buildingCost": 180,
+    "wonderCost": 450,
+    "techs": [
+      {
+        "name": "Plate Armor and Heraldry",
+        "row": 1,
+        "prerequisites": [
+          "Chivalry and Crusades",
+          "Craft Guilds"
+        ],
+        "quote": "Articulated steel plates turned the warrior into a gleaming monument of nobility."
+      },
+      {
+        "name": "Bombard Artillery",
+        "row": 3,
+        "prerequisites": [
+          "Crossbow Tactics",
+          "Stone Castles"
+        ],
+        "quote": "Black powder and cast bronze shattered medieval walls that had stood for centuries."
+      },
+      {
+        "name": "Double-Entry Banking",
+        "row": 5,
+        "prerequisites": [
+          "Hanseatic Commerce",
+          "Medieval Universities"
+        ],
+        "quote": "Bills of exchange and ledgers financed kings, voyages, and masterpieces."
+      }
+    ]
   },
   {
-    "name": "Bombard Artillery",
+    "columnNumber": 6,
     "era": "Late Middle Ages and Renaissance",
-    "cost": 200,
-    "column": 5,
-    "row": 3,
-    "prerequisites": [
-      "Crossbow Tactics",
-      "Stone Castles"
-    ],
-    "quote": "Black powder and cast bronze shattered medieval walls that had stood for centuries."
+    "techCost": 275,
+    "buildingCost": 190,
+    "wonderCost": 500,
+    "techs": [
+      {
+        "name": "Renaissance Humanism",
+        "row": 2,
+        "prerequisites": [
+          "Medieval Universities"
+        ],
+        "quote": "Man is the measure of all things; art and reason awakened across the cities."
+      },
+      {
+        "name": "Printing Press",
+        "row": 4,
+        "prerequisites": [
+          "Medieval Universities",
+          "Craft Guilds"
+        ],
+        "quote": "Movable type multiplied books faster than any scriptorium could ever dream."
+      },
+      {
+        "name": "Ocean Navigation",
+        "row": 6,
+        "prerequisites": [
+          "Hanseatic Commerce",
+          "Double-Entry Banking"
+        ],
+        "quote": "Astrolabe, compass, and caravel opened the Atlantic and the wider world."
+      }
+    ]
   },
   {
-    "name": "Double-Entry Banking",
-    "era": "Late Middle Ages and Renaissance",
-    "cost": 200,
-    "column": 5,
-    "row": 5,
-    "prerequisites": [
-      "Hanseatic Commerce",
-      "Medieval Universities"
-    ],
-    "quote": "Bills of exchange and ledgers financed kings, voyages, and masterpieces."
-  },
-  {
-    "name": "Renaissance Humanism",
-    "era": "Late Middle Ages and Renaissance",
-    "cost": 275,
-    "column": 6,
-    "row": 2,
-    "prerequisites": [
-      "Medieval Universities"
-    ],
-    "quote": "Man is the measure of all things; art and reason awakened across the cities."
-  },
-  {
-    "name": "Printing Press",
-    "era": "Late Middle Ages and Renaissance",
-    "cost": 275,
-    "column": 6,
-    "row": 4,
-    "prerequisites": [
-      "Medieval Universities",
-      "Craft Guilds"
-    ],
-    "quote": "Movable type multiplied books faster than any scriptorium could ever dream."
-  },
-  {
-    "name": "Ocean Navigation",
-    "era": "Late Middle Ages and Renaissance",
-    "cost": 275,
-    "column": 6,
-    "row": 6,
-    "prerequisites": [
-      "Hanseatic Commerce",
-      "Double-Entry Banking"
-    ],
-    "quote": "Astrolabe, compass, and caravel opened the Atlantic and the wider world."
-  },
-  {
-    "name": "Pike and Shot",
+    "columnNumber": 7,
     "era": "Early Modern Era",
-    "cost": 380,
-    "column": 7,
-    "row": 1,
-    "prerequisites": [
-      "Plate Armor and Heraldry",
-      "Bombard Artillery"
-    ],
-    "quote": "Tercios of pikemen and arquebusiers dominated the battlefields of Europe."
+    "techCost": 380,
+    "buildingCost": 250,
+    "wonderCost": 600,
+    "techs": [
+      {
+        "name": "Pike and Shot",
+        "row": 1,
+        "prerequisites": [
+          "Plate Armor and Heraldry",
+          "Bombard Artillery"
+        ],
+        "quote": "Tercios of pikemen and arquebusiers dominated the battlefields of Europe."
+      },
+      {
+        "name": "Bastion Fortifications",
+        "row": 3,
+        "prerequisites": [
+          "Bombard Artillery"
+        ],
+        "quote": "Low, angled star-forts deflected cannonballs and created deadly crossfires."
+      },
+      {
+        "name": "Chartered Companies",
+        "row": 5,
+        "prerequisites": [
+          "Ocean Navigation",
+          "Double-Entry Banking"
+        ],
+        "quote": "Joint-stock fleets carried European flags and trade monopolies across every ocean."
+      }
+    ]
   },
   {
-    "name": "Bastion Fortifications",
+    "columnNumber": 8,
     "era": "Early Modern Era",
-    "cost": 380,
-    "column": 7,
-    "row": 3,
-    "prerequisites": [
-      "Bombard Artillery"
-    ],
-    "quote": "Low, angled star-forts deflected cannonballs and created deadly crossfires."
+    "techCost": 480,
+    "buildingCost": 240,
+    "wonderCost": 720,
+    "techs": [
+      {
+        "name": "Scientific Revolution",
+        "row": 2,
+        "prerequisites": [
+          "Printing Press",
+          "Renaissance Humanism"
+        ],
+        "quote": "Observation, mathematics, and experiment unveiled the laws of motion and the heavens."
+      },
+      {
+        "name": "Westphalian Diplomacy",
+        "row": 4,
+        "prerequisites": [
+          "Printing Press",
+          "Pike and Shot"
+        ],
+        "quote": "Sovereign states recognized borders, embassies, and the balance of power."
+      },
+      {
+        "name": "Manufactories",
+        "row": 6,
+        "prerequisites": [
+          "Chartered Companies",
+          "Craft Guilds"
+        ],
+        "quote": "Division of labor under one roof multiplied the output of cloth, glass, and arms."
+      }
+    ]
   },
   {
-    "name": "Chartered Companies",
-    "era": "Early Modern Era",
-    "cost": 380,
-    "column": 7,
-    "row": 5,
-    "prerequisites": [
-      "Ocean Navigation",
-      "Double-Entry Banking"
-    ],
-    "quote": "Joint-stock fleets carried European flags and trade monopolies across every ocean."
-  },
-  {
-    "name": "Scientific Revolution",
-    "era": "Early Modern Era",
-    "cost": 480,
-    "column": 8,
-    "row": 2,
-    "prerequisites": [
-      "Printing Press",
-      "Renaissance Humanism"
-    ],
-    "quote": "Observation, mathematics, and experiment unveiled the laws of motion and the heavens."
-  },
-  {
-    "name": "Westphalian Diplomacy",
-    "era": "Early Modern Era",
-    "cost": 480,
-    "column": 8,
-    "row": 4,
-    "prerequisites": [
-      "Printing Press",
-      "Pike and Shot"
-    ],
-    "quote": "Sovereign states recognized borders, embassies, and the balance of power."
-  },
-  {
-    "name": "Manufactories",
-    "era": "Early Modern Era",
-    "cost": 480,
-    "column": 8,
-    "row": 6,
-    "prerequisites": [
-      "Chartered Companies",
-      "Craft Guilds"
-    ],
-    "quote": "Division of labor under one roof multiplied the output of cloth, glass, and arms."
-  },
-  {
-    "name": "Linear Infantry",
+    "columnNumber": 9,
     "era": "Age of Enlightenment",
-    "cost": 620,
-    "column": 9,
-    "row": 1,
-    "prerequisites": [
-      "Pike and Shot",
-      "Bastion Fortifications"
-    ],
-    "quote": "Flintlock muskets, socket bayonets, and strict drill turned regiments into machines."
+    "techCost": 620,
+    "buildingCost": 320,
+    "wonderCost": 800,
+    "techs": [
+      {
+        "name": "Linear Infantry",
+        "row": 1,
+        "prerequisites": [
+          "Pike and Shot",
+          "Bastion Fortifications"
+        ],
+        "quote": "Flintlock muskets, socket bayonets, and strict drill turned regiments into machines."
+      },
+      {
+        "name": "Mobile Field Artillery",
+        "row": 3,
+        "prerequisites": [
+          "Bastion Fortifications",
+          "Scientific Revolution"
+        ],
+        "quote": "Standardized lightened barrels allowed batteries to maneuver swiftly with the army."
+      },
+      {
+        "name": "Stock Exchanges",
+        "row": 5,
+        "prerequisites": [
+          "Chartered Companies",
+          "Manufactories"
+        ],
+        "quote": "Public debt, shares, and central banks mobilized the wealth of entire nations."
+      }
+    ]
   },
   {
-    "name": "Mobile Field Artillery",
+    "columnNumber": 10,
     "era": "Age of Enlightenment",
-    "cost": 620,
-    "column": 9,
-    "row": 3,
-    "prerequisites": [
-      "Bastion Fortifications",
-      "Scientific Revolution"
-    ],
-    "quote": "Standardized lightened barrels allowed batteries to maneuver swiftly with the army."
+    "techCost": 780,
+    "buildingCost": 310,
+    "wonderCost": 880,
+    "techs": [
+      {
+        "name": "Enlightenment Philosophy",
+        "row": 2,
+        "prerequisites": [
+          "Scientific Revolution",
+          "Westphalian Diplomacy"
+        ],
+        "quote": "Reason, constitutional law, and encyclopedias challenged old dogmas."
+      },
+      {
+        "name": "Agricultural Improvement",
+        "row": 4,
+        "prerequisites": [
+          "Manufactories",
+          "Scientific Revolution"
+        ],
+        "quote": "Seed drills, clover rotation, and selective breeding fed growing European cities."
+      },
+      {
+        "name": "Ships of the Line",
+        "row": 6,
+        "prerequisites": [
+          "Ocean Navigation",
+          "Mobile Field Artillery"
+        ],
+        "quote": "Three-decked wooden walls bristling with broadsides ruled the high seas."
+      }
+    ]
   },
   {
-    "name": "Stock Exchanges",
-    "era": "Age of Enlightenment",
-    "cost": 620,
-    "column": 9,
-    "row": 5,
-    "prerequisites": [
-      "Chartered Companies",
-      "Manufactories"
-    ],
-    "quote": "Public debt, shares, and central banks mobilized the wealth of entire nations."
-  },
-  {
-    "name": "Enlightenment Philosophy",
-    "era": "Age of Enlightenment",
-    "cost": 780,
-    "column": 10,
-    "row": 2,
-    "prerequisites": [
-      "Scientific Revolution",
-      "Westphalian Diplomacy"
-    ],
-    "quote": "Reason, constitutional law, and encyclopedias challenged old dogmas."
-  },
-  {
-    "name": "Agricultural Improvement",
-    "era": "Age of Enlightenment",
-    "cost": 780,
-    "column": 10,
-    "row": 4,
-    "prerequisites": [
-      "Manufactories",
-      "Scientific Revolution"
-    ],
-    "quote": "Seed drills, clover rotation, and selective breeding fed growing European cities."
-  },
-  {
-    "name": "Ships of the Line",
-    "era": "Age of Enlightenment",
-    "cost": 780,
-    "column": 10,
-    "row": 6,
-    "prerequisites": [
-      "Ocean Navigation",
-      "Mobile Field Artillery"
-    ],
-    "quote": "Three-decked wooden walls bristling with broadsides ruled the high seas."
-  },
-  {
-    "name": "Steam Engine",
+    "columnNumber": 11,
     "era": "Industrial Era",
-    "cost": 980,
-    "column": 11,
-    "row": 2,
-    "prerequisites": [
-      "Manufactories",
-      "Agricultural Improvement"
-    ],
-    "quote": "Coal and boiling water freed industry from wind and waterwheel."
+    "techCost": 980,
+    "buildingCost": 380,
+    "wonderCost": 960,
+    "techs": [
+      {
+        "name": "Steam Engine",
+        "row": 2,
+        "prerequisites": [
+          "Manufactories",
+          "Agricultural Improvement"
+        ],
+        "quote": "Coal and boiling water freed industry from wind and waterwheel."
+      },
+      {
+        "name": "Rifled Firearms",
+        "row": 4,
+        "prerequisites": [
+          "Linear Infantry",
+          "Mobile Field Artillery"
+        ],
+        "quote": "Breech-loading rifles and steel guns ended the age of close-order columns."
+      },
+      {
+        "name": "Nationalism and Constitutions",
+        "row": 6,
+        "prerequisites": [
+          "Enlightenment Philosophy",
+          "Stock Exchanges"
+        ],
+        "quote": "Citizens rallied behind national flags, parliaments, and unified homelands."
+      }
+    ]
   },
   {
-    "name": "Rifled Firearms",
+    "columnNumber": 12,
     "era": "Industrial Era",
-    "cost": 980,
-    "column": 11,
-    "row": 4,
-    "prerequisites": [
-      "Linear Infantry",
-      "Mobile Field Artillery"
-    ],
-    "quote": "Breech-loading rifles and steel guns ended the age of close-order columns."
+    "techCost": 1200,
+    "buildingCost": 390,
+    "wonderCost": 1050,
+    "techs": [
+      {
+        "name": "Railways",
+        "row": 1,
+        "prerequisites": [
+          "Steam Engine"
+        ],
+        "quote": "Iron rails stitched continents together in days instead of weeks."
+      },
+      {
+        "name": "Industrial Chemistry",
+        "row": 3,
+        "prerequisites": [
+          "Steam Engine",
+          "Scientific Revolution"
+        ],
+        "quote": "Synthetic dyes, fertilizers, and high explosives transformed both farms and factories."
+      },
+      {
+        "name": "Ironclad Fleets",
+        "row": 5,
+        "prerequisites": [
+          "Steam Engine",
+          "Ships of the Line",
+          "Rifled Firearms"
+        ],
+        "quote": "Armored hulls, steam turbines, and rotating turrets made wooden navies obsolete."
+      }
+    ]
   },
   {
-    "name": "Nationalism and Constitutions",
-    "era": "Industrial Era",
-    "cost": 980,
-    "column": 11,
-    "row": 6,
-    "prerequisites": [
-      "Enlightenment Philosophy",
-      "Stock Exchanges"
-    ],
-    "quote": "Citizens rallied behind national flags, parliaments, and unified homelands."
-  },
-  {
-    "name": "Railways",
-    "era": "Industrial Era",
-    "cost": 1200,
-    "column": 12,
-    "row": 1,
-    "prerequisites": [
-      "Steam Engine"
-    ],
-    "quote": "Iron rails stitched continents together in days instead of weeks."
-  },
-  {
-    "name": "Industrial Chemistry",
-    "era": "Industrial Era",
-    "cost": 1200,
-    "column": 12,
-    "row": 3,
-    "prerequisites": [
-      "Steam Engine",
-      "Scientific Revolution"
-    ],
-    "quote": "Synthetic dyes, fertilizers, and high explosives transformed both farms and factories."
-  },
-  {
-    "name": "Ironclad Fleets",
-    "era": "Industrial Era",
-    "cost": 1200,
-    "column": 12,
-    "row": 5,
-    "prerequisites": [
-      "Steam Engine",
-      "Ships of the Line",
-      "Rifled Firearms"
-    ],
-    "quote": "Armored hulls, steam turbines, and rotating turrets made wooden navies obsolete."
-  },
-  {
-    "name": "Combustion Engine",
+    "columnNumber": 13,
     "era": "Age of World Wars",
-    "cost": 1500,
-    "column": 13,
-    "row": 2,
-    "prerequisites": [
-      "Railways",
-      "Industrial Chemistry"
-    ],
-    "quote": "Refined oil powered automobiles, tractors, and the first aircraft."
+    "techCost": 1500,
+    "buildingCost": 480,
+    "wonderCost": 1200,
+    "techs": [
+      {
+        "name": "Combustion Engine",
+        "row": 2,
+        "prerequisites": [
+          "Railways",
+          "Industrial Chemistry"
+        ],
+        "quote": "Refined oil powered automobiles, tractors, and the first aircraft."
+      },
+      {
+        "name": "Trench and Siege Warfare",
+        "row": 4,
+        "prerequisites": [
+          "Rifled Firearms",
+          "Railways"
+        ],
+        "quote": "Machine guns, barbed wire, and heavy howitzers turned fronts into fortified scars."
+      },
+      {
+        "name": "Mass Media and Radio",
+        "row": 6,
+        "prerequisites": [
+          "Nationalism and Constitutions",
+          "Industrial Chemistry"
+        ],
+        "quote": "Wireless broadcasts carried news, music, and political speeches into every home."
+      }
+    ]
   },
   {
-    "name": "Trench and Siege Warfare",
+    "columnNumber": 14,
     "era": "Age of World Wars",
-    "cost": 1500,
-    "column": 13,
-    "row": 4,
-    "prerequisites": [
-      "Rifled Firearms",
-      "Railways"
-    ],
-    "quote": "Machine guns, barbed wire, and heavy howitzers turned fronts into fortified scars."
+    "techCost": 1850,
+    "buildingCost": 470,
+    "wonderCost": 1320,
+    "techs": [
+      {
+        "name": "Armored Warfare",
+        "row": 1,
+        "prerequisites": [
+          "Combustion Engine",
+          "Trench and Siege Warfare"
+        ],
+        "quote": "Tracked steel tanks and motorized divisions restored speed and shock to land warfare."
+      },
+      {
+        "name": "Military Aviation",
+        "row": 3,
+        "prerequisites": [
+          "Combustion Engine"
+        ],
+        "quote": "Control of the skies became the decisive prerequisite for victory on land and sea."
+      },
+      {
+        "name": "Radar and Cryptography",
+        "row": 5,
+        "prerequisites": [
+          "Mass Media and Radio",
+          "Combustion Engine"
+        ],
+        "quote": "Invisible radio waves and broken ciphers won battles before a shot was fired."
+      }
+    ]
   },
   {
-    "name": "Mass Media and Radio",
-    "era": "Age of World Wars",
-    "cost": 1500,
-    "column": 13,
-    "row": 6,
-    "prerequisites": [
-      "Nationalism and Constitutions",
-      "Industrial Chemistry"
-    ],
-    "quote": "Wireless broadcasts carried news, music, and political speeches into every home."
-  },
-  {
-    "name": "Armored Warfare",
-    "era": "Age of World Wars",
-    "cost": 1850,
-    "column": 14,
-    "row": 1,
-    "prerequisites": [
-      "Combustion Engine",
-      "Trench and Siege Warfare"
-    ],
-    "quote": "Tracked steel tanks and motorized divisions restored speed and shock to land warfare."
-  },
-  {
-    "name": "Military Aviation",
-    "era": "Age of World Wars",
-    "cost": 1850,
-    "column": 14,
-    "row": 3,
-    "prerequisites": [
-      "Combustion Engine"
-    ],
-    "quote": "Control of the skies became the decisive prerequisite for victory on land and sea."
-  },
-  {
-    "name": "Radar and Cryptography",
-    "era": "Age of World Wars",
-    "cost": 1850,
-    "column": 14,
-    "row": 5,
-    "prerequisites": [
-      "Mass Media and Radio",
-      "Combustion Engine"
-    ],
-    "quote": "Invisible radio waves and broken ciphers won battles before a shot was fired."
-  },
-  {
-    "name": "Nuclear Physics",
+    "columnNumber": 15,
     "era": "Cold War and Contemporary Era",
-    "cost": 2250,
-    "column": 15,
-    "row": 1,
-    "prerequisites": [
-      "Industrial Chemistry",
-      "Radar and Cryptography"
-    ],
-    "quote": "Splitting the atom unleashed both boundless electrical power and ultimate deterrence."
+    "techCost": 2250,
+    "buildingCost": 580,
+    "wonderCost": 1450,
+    "techs": [
+      {
+        "name": "Nuclear Physics",
+        "row": 1,
+        "prerequisites": [
+          "Industrial Chemistry",
+          "Radar and Cryptography"
+        ],
+        "quote": "Splitting the atom unleashed both boundless electrical power and ultimate deterrence."
+      },
+      {
+        "name": "Jet Propulsion",
+        "row": 3,
+        "prerequisites": [
+          "Military Aviation",
+          "Armored Warfare"
+        ],
+        "quote": "Swept wings and turbojets shattered the sound barrier across European skies."
+      },
+      {
+        "name": "United Nations",
+        "row": 5,
+        "prerequisites": [
+          "Mass Media and Radio",
+          "Westphalian Diplomacy"
+        ],
+        "quote": "Out of the ashes of total war rose institutions of collective security and human rights."
+      }
+    ]
   },
   {
-    "name": "Jet Propulsion",
+    "columnNumber": 16,
     "era": "Cold War and Contemporary Era",
-    "cost": 2250,
-    "column": 15,
-    "row": 3,
-    "prerequisites": [
-      "Military Aviation",
-      "Armored Warfare"
-    ],
-    "quote": "Swept wings and turbojets shattered the sound barrier across European skies."
-  },
-  {
-    "name": "United Nations",
-    "era": "Cold War and Contemporary Era",
-    "cost": 2250,
-    "column": 15,
-    "row": 5,
-    "prerequisites": [
-      "Mass Media and Radio",
-      "Westphalian Diplomacy"
-    ],
-    "quote": "Out of the ashes of total war rose institutions of collective security and human rights."
-  },
-  {
-    "name": "Strategic Rocketry",
-    "era": "Cold War and Contemporary Era",
-    "cost": 2800,
-    "column": 16,
-    "row": 2,
-    "prerequisites": [
-      "Nuclear Physics",
-      "Jet Propulsion"
-    ],
-    "quote": "Liquid-fueled boosters reached orbit and placed satellites above the Earth."
-  },
-  {
-    "name": "Automation and Electronics",
-    "era": "Cold War and Contemporary Era",
-    "cost": 2800,
-    "column": 16,
-    "row": 4,
-    "prerequisites": [
-      "Radar and Cryptography",
-      "Jet Propulsion"
-    ],
-    "quote": "Transistors, microprocessors, and robotics inaugurated the digital age."
-  },
-  {
-    "name": "European Common Market",
-    "era": "Cold War and Contemporary Era",
-    "cost": 2800,
-    "column": 16,
-    "row": 6,
-    "prerequisites": [
-      "United Nations",
-      "Stock Exchanges"
-    ],
-    "quote": "Coal, steel, open borders, and a shared currency united former rivals in peace."
+    "techCost": 2800,
+    "buildingCost": 560,
+    "wonderCost": 1650,
+    "techs": [
+      {
+        "name": "Strategic Rocketry",
+        "row": 2,
+        "prerequisites": [
+          "Nuclear Physics",
+          "Jet Propulsion"
+        ],
+        "quote": "Liquid-fueled boosters reached orbit and placed satellites above the Earth."
+      },
+      {
+        "name": "Automation and Electronics",
+        "row": 4,
+        "prerequisites": [
+          "Radar and Cryptography",
+          "Jet Propulsion"
+        ],
+        "quote": "Transistors, microprocessors, and robotics inaugurated the digital age."
+      },
+      {
+        "name": "European Common Market",
+        "row": 6,
+        "prerequisites": [
+          "United Nations",
+          "Stock Exchanges"
+        ],
+        "quote": "Coal, steel, open borders, and a shared currency united former rivals in peace."
+      }
+    ]
   }
 ]
