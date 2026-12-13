@@ -1,0 +1,64 @@
+[
+  {
+    "name": "Cultured",
+    "color": "#663399",
+    "friendBonusUniques": [
+      "[+3 Culture] in capital"
+    ],
+    "allyBonusUniques": [
+      "[+8 Culture] in capital"
+    ]
+  },
+  {
+    "name": "Diplomatic",
+    "color": "#3366CC",
+    "friendBonusUniques": [
+      "Resting point for Influence with City-States is increased by [5]"
+    ],
+    "allyBonusUniques": [
+      "Resting point for Influence with City-States is increased by [10]"
+    ]
+  },
+  {
+    "name": "Maritime",
+    "color": "#008080",
+    "friendBonusUniques": [
+      "[+2 Food] in capital"
+    ],
+    "allyBonusUniques": [
+      "[+4 Food] in all cities"
+    ]
+  },
+  {
+    "name": "Mercantile",
+    "color": "#DAA520",
+    "friendBonusUniques": [
+      "[+3 Gold] in capital",
+      "[+2 Happiness]"
+    ],
+    "allyBonusUniques": [
+      "[+8 Gold] in capital",
+      "[+4 Happiness]"
+    ]
+  },
+  {
+    "name": "Militaristic",
+    "color": "#B22222",
+    "friendBonusUniques": [
+      "[+15] XP for new [Military] units [in this city]"
+    ],
+    "allyBonusUniques": [
+      "[+30] XP for new [Military] units [in this city]"
+    ]
+  },
+  {
+    "name": "Religious",
+    "color": "#FFD700",
+    "friendBonusUniques": [
+      "[+3 Faith] in capital"
+    ],
+    "allyBonusUniques": [
+      "[+8 Faith] in capital"
+    ]
+  }
+]

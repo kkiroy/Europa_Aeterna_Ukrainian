@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Catholicism",
+    "type": "Founder",
+    "uniques": [
+      "[+1 Culture] per [3] followers of this religion in other cities"
+    ]
+  },
+  {
+    "name": "Protestantism",
+    "type": "Follower",
+    "uniques": [
+      "[+1 Production] from [Workshop]"
+    ]
+  },
+  {
+    "name": "Eastern Orthodoxy",
+    "type": "Follower",
+    "uniques": [
+      "[+1 Culture] from [Monastery]"
+    ]
+  },
+  {
+    "name": "Islam",
+    "type": "Follower",
+    "uniques": [
+      "[+1 Gold] for every [4] followers of this religion in this city"
+    ]
+  }
+]

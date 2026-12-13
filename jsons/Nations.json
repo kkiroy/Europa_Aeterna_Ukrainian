@@ -9,7 +9,6 @@
       "Grassland"
     ],
     "preferredVictoryType": "Cultural",
-    "personality": "Aggressive",
     "outerColor": [
       24,
       56,
@@ -51,7 +50,6 @@
       "Coast"
     ],
     "preferredVictoryType": "Scientific",
-    "personality": "Diplomatic",
     "outerColor": [
       180,
       25,
@@ -93,7 +91,6 @@
       "Hill"
     ],
     "preferredVictoryType": "Domination",
-    "personality": "Aggressive",
     "outerColor": [
       210,
       160,
@@ -135,7 +132,6 @@
       "Coast"
     ],
     "preferredVictoryType": "Diplomatic",
-    "personality": "Neutral",
     "outerColor": [
       20,
       105,
@@ -175,7 +171,6 @@
       "Coast"
     ],
     "preferredVictoryType": "Diplomatic",
-    "personality": "Diplomatic",
     "outerColor": [
       200,
       35,
@@ -215,7 +210,6 @@
       "Plains"
     ],
     "preferredVictoryType": "Domination",
-    "personality": "Aggressive",
     "outerColor": [
       35,
       45,
@@ -257,7 +251,6 @@
       "Hill"
     ],
     "preferredVictoryType": "Diplomatic",
-    "personality": "Diplomatic",
     "outerColor": [
       235,
       195,
@@ -299,7 +292,6 @@
       "Grassland"
     ],
     "preferredVictoryType": "Cultural",
-    "personality": "Neutral",
     "outerColor": [
       30,
       130,
@@ -341,7 +333,6 @@
       "Coast"
     ],
     "preferredVictoryType": "Scientific",
-    "personality": "Diplomatic",
     "outerColor": [
       230,
       110,
@@ -381,7 +372,6 @@
       "Forest"
     ],
     "preferredVictoryType": "Domination",
-    "personality": "Aggressive",
     "outerColor": [
       30,
       90,
@@ -421,7 +411,6 @@
       "Plains"
     ],
     "preferredVictoryType": "Domination",
-    "personality": "Neutral",
     "outerColor": [
       200,
       30,
@@ -463,7 +452,6 @@
       "Forest"
     ],
     "preferredVictoryType": "Cultural",
-    "personality": "Neutral",
     "outerColor": [
       35,
       85,
@@ -505,7 +493,6 @@
       "Plains"
     ],
     "preferredVictoryType": "Domination",
-    "personality": "Aggressive",
     "outerColor": [
       140,
       30,
@@ -547,7 +534,6 @@
       "Coast"
     ],
     "preferredVictoryType": "Cultural",
-    "personality": "Diplomatic",
     "outerColor": [
       125,
       35,
@@ -589,7 +575,6 @@
       "Coast"
     ],
     "preferredVictoryType": "Domination",
-    "personality": "Aggressive",
     "outerColor": [
       25,
       120,
@@ -631,7 +616,6 @@
       "Coast"
     ],
     "preferredVictoryType": "Time",
-    "personality": "Neutral",
     "outerColor": [
       195,
       30,

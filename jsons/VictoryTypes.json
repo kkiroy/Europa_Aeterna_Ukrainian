@@ -1,0 +1,28 @@
+[
+  {
+    "name": "Domination",
+    "milestones": [
+      "Capture all capitals"
+    ]
+  },
+  {
+    "name": "Cultural",
+    "milestones": [
+      "Construct [Uffizi Gallery]",
+      "Construct [Palace of Versailles]",
+      "Construct [Eiffel Tower]"
+    ]
+  },
+  {
+    "name": "Scientific",
+    "milestones": [
+      "Construct [CERN Laboratory]"
+    ]
+  },
+  {
+    "name": "Diplomatic",
+    "milestones": [
+      "Construct [European Integration Center]"
+    ]
+  }
+]
